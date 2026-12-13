@@ -10,7 +10,8 @@ Servers that give an agent access to an app or service.
 
 | Folder | What it does | Transport / install | Auth | Source |
 |---|---|---|---|---|
-| *(none yet)* | | | | |
+| [`scrapling-mcp/`](scrapling-mcp/NOTES.md) | 17 tools for scraping and a stealth browser: one-shot and session fetches, page actions, JavaScript, screenshots, network history, saved login state; strips hidden prompt-injection text | stdio (or Streamable HTTP with a required token); `pip install "scrapling[ai]"` or Docker | None in stdio | D4Vinci/Scrapling (BSD-3-Clause) |
+| [`dify/`](dify/NOTES.md) | Dify's own MCP endpoint (`dify_find`, `dify_read`, `dify_write`, `dify_destructive`, `dify_skill`) and the difyctl CLI: run Dify workflow and chatflow apps, manage plugins, models and credentials; plus notes on self-hosting Dify | Streamable HTTP at `/openapi/v1/mcp`; difyctl from GitHub releases | Personal access token (`dpat_…`) | langgenius/dify (modified Apache-2.0) |
 
 ## CLIs and scripts
 

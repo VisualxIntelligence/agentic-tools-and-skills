@@ -8,7 +8,8 @@ Update it whenever a skill is added that overlaps with one already here. Also ch
 
 | Job | Default | Use instead when… |
 |---|---|---|
-| *(none yet)* | | |
+| **Scrape, crawl or extract data from a website** | [`scrapling-official`](../skills/scrapling-official/NOTES.md) | you are signed in to the site as yourself and need to click through it → a browser tool (Claude in Chrome, the built-in browser); the site has an API or export → use that |
+| **Build or run Dify workflow and chatflow apps** | [`difyctl`](../skills/difyctl/NOTES.md) | — |
 
 ## Starter set
 
@@ -22,4 +23,5 @@ The skills worth keeping installed in `~/.claude/skills/` at all times. Keep it 
 
 Skills that share a topic but not a trigger, so both can be installed.
 
-*(none yet)*
+- **`scrapling-official` with the [`scrapling-mcp`](../tools/scrapling-mcp/NOTES.md) server.** The skill carries the MCP guide in `references/mcp-server.md`, so the two work together.
+- **`difyctl` with the [Dify MCP endpoint](../tools/dify/NOTES.md).** The skill is written for both; with both present it prefers difyctl.

@@ -88,3 +88,24 @@ Installing several skills that claim the same job makes it unpredictable which o
 - **Claude apps:** upload the skill folder as a zip; scripts need code execution enabled.
 - **Other agents:** keep `SKILL.md` free of tool names that only one harness has, or say which harness it needs under Requirements. `AGENTS.md` carries repo instructions for agents that read it.
 - **Marketplaces** have their own rules about what a listing may contain (some reject frontmatter in the body field, some require literal example output). Record each marketplace's rules under [`guides/`](README.md) as they are learnt, and the listing link in the skill's `NOTES.md`.
+
+## 11. Rules learnt from surveys
+
+Each rule names the survey and source it came from (see [`../SOURCES.md`](../SOURCES.md)).
+
+**Build a big skill as a tree of maps and leaves** (survey 1, Dify's `skills/README.md` for difyctl).
+- `SKILL.md` and the files it links to directly are *maps*: short (Dify keeps them under 60 lines), mostly links. The files one level further down are *leaves* that hold the detail, and a leaf links only to other leaves in its own folder.
+- Every file is at most two hops from `SKILL.md`, so the agent never digs deep to find a fact.
+- Write every link as "Read X when …", so the agent knows when to follow it, not just that it exists.
+- Put each fact in one place and link to it from elsewhere.
+- Test the tree: Dify's CI checks links, depth, file sizes, and that every command named in the docs really exists with those flags. Docs that name commands go stale fast without such a test.
+
+**Scope a description with "Use only when … Do not use for …"** (survey 1, Dify's `.agents/skills/`). Each of Dify's internal skills names the folder and the request type it covers and lists the nearby requests it must not take ("Do not use for implementation-only requests, frontend code, or backend code outside `api/`"). The exclusions stop neighbouring skills from firing on each other's work.
+
+**Route, don't repeat** (survey 1, Dify). A skill that lives inside a codebase points to the nearest `AGENTS.md` for commands and package facts and keeps only the workflow itself, so the facts are not kept in two places.
+
+**Gate a build with human approvals and forbid quiet substitutes** (survey 1, difyctl's build flow). Spec, plan, build and hand-over each end with the human's yes; requirement ids run through all four. When something blocks the agreed design, the agent stops and reports options instead of swapping in a workaround (a raw HTTP call for a missing tool, prompt text for a missing knowledge base). "Go" approves only the options already shown.
+
+**An agent login should not block** (survey 1, difyctl). Device-flow login runs with `--no-wait`: the agent prints the URL and code, ends its turn, and resumes when the human replies. No polling, no sleeping, no token pasted into the chat.
+
+**Clean web content before the agent reads it** (survey 1, Scrapling). Pages can hide instructions in text the reader never sees. Scrapling's `--ai-targeted` mode and its MCP server keep only the main content and strip hidden elements, `aria-hidden` text, comments, `<template>` tags and zero-width characters. Any skill or tool here that feeds web pages to an agent should do the same, or say that it doesn't.

@@ -12,7 +12,7 @@ Web and document research, competitor and market briefs, source checking, summar
 
 | Skill | Does | Needs | Source |
 |---|---|---|---|
-| *(none yet)* | | | |
+| [`scrapling-official`](scrapling-official/NOTES.md) | Scrape and crawl websites with Scrapling: HTTP with real browser fingerprints, a stealth browser that passes Cloudflare checks, adaptive parsing, concurrent spiders, prompt-injection cleaning, RAG feeding | Python 3.10+, `scrapling[all]`; browsers via `scrapling install` | D4Vinci/Scrapling (BSD-3-Clause) |
 
 ## Writing and content
 
@@ -44,7 +44,7 @@ Multi-step workflows, scheduled jobs, browser and computer use, delegating to su
 
 | Skill | Does | Needs | Source |
 |---|---|---|---|
-| *(none yet)* | | | |
+| [`difyctl`](difyctl/NOTES.md) | Operate a Dify server through difyctl or Dify's MCP tools: find and run operations, and build, test and publish Workflow and Chatflow apps through a spec → plan → build → hand-over flow with human gates | A Dify server; difyctl or the Dify MCP endpoint | langgenius/dify (modified Apache-2.0) |
 
 ## Evals, review and QA
 

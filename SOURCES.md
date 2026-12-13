@@ -2,7 +2,7 @@
 
 The repositories surveyed for this collection, what was taken from each, and under which licence. Every copied folder carries its upstream `LICENSE` file and a `NOTES.md` naming the source commit.
 
-Surveys so far: none. The repo was set up on 13 December 2026.
+Surveys so far: 13 December 2026 (1–2).
 
 ## How to add a row
 
@@ -16,4 +16,5 @@ A blank row to copy is in [`docs/templates/SOURCES-row.md`](docs/templates/SOURC
 
 | # | Repository | What it is | Licence | Commit | In this repo |
 |---|---|---|---|---|---|
-| — | *(none yet)* | | | | |
+| 1 | [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | Adaptive web-scraping framework: fetchers, stealth browser, parser, spiders, CLI, MCP server and an official agent skill | BSD-3-Clause (© Karim Shoair) | `d36a41d` | [`skills/scrapling-official/`](skills/scrapling-official/NOTES.md) (the agent skill, folder renamed); [`tools/scrapling-mcp/`](tools/scrapling-mcp/NOTES.md) (notes only); prompt-injection rule in [`docs/techniques.md`](docs/techniques.md#11-rules-learnt-from-surveys). Not copied: the packaged `.zip` (same files), the docs site (covered by the skill's `references/`) |
+| 2 | [langgenius/dify](https://github.com/langgenius/dify) | Self-hostable LLM app platform: workflows, RAG, agents, plugins; MCP endpoint and difyctl CLI | Modified Apache-2.0 (© LangGenius, Inc.; no multi-tenant service without a licence, keep the console logo) | `1d0521d` | [`skills/difyctl/`](skills/difyctl/NOTES.md); [`tools/dify/`](tools/dify/NOTES.md) (notes only); skill-tree and description rules in [`docs/techniques.md`](docs/techniques.md#11-rules-learnt-from-surveys). Not copied: six internal dev skills in `.agents/skills/` (scoped to Dify's own codebase), `dify-agent`, `connectors/` |

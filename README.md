@@ -44,7 +44,8 @@ When a skill lands, add a row here under its job with a link to its `NOTES.md`:
 
 | Skill | Does |
 |---|---|
-| *(none yet)* | |
+| [`scrapling-official`](skills/scrapling-official/NOTES.md) | **Research.** Scrape and crawl websites with Scrapling: browser-fingerprinted HTTP, a stealth browser for bot-protected pages, adaptive parsing, spiders, and `--ai-targeted` cleaning against prompt injection |
+| [`difyctl`](skills/difyctl/NOTES.md) | **Automation.** Build, test and publish Dify Workflow and Chatflow apps and run any Dify operation, through difyctl or Dify's MCP tools, with human approval at each stage |
 
 ## [`agents/`](agents/README.md) — subagents
 
@@ -52,7 +53,12 @@ Nothing added yet. Subagent definitions (`<name>.md` with frontmatter) and the p
 
 ## [`tools/`](tools/README.md) — MCP servers, CLIs and scripts
 
-Nothing added yet. Grouped in [`tools/README.md`](tools/README.md) as MCP servers, CLIs and scripts, evals and testing, and memory and context.
+Grouped in [`tools/README.md`](tools/README.md) as MCP servers, CLIs and scripts, evals and testing, and memory and context.
+
+**MCP servers**
+
+- [`scrapling-mcp/`](tools/scrapling-mcp/NOTES.md): scraping and a stealth browser as 17 MCP tools, with hidden-text cleaning; stdio, or HTTP only with a token.
+- [`dify/`](tools/dify/NOTES.md): Dify's MCP endpoint and the difyctl CLI for running and building Dify apps, and the licence terms for self-hosting Dify.
 
 ## [`plugins/`](plugins/README.md) — Claude Code plugins
 
@@ -97,6 +103,7 @@ Each survey is listed in full, with commits and licences, in [`SOURCES.md`](SOUR
 | # | Date (2026) | Added |
 |---|---|---|
 | 0 | 13 Dec | Repo set up: folder layout, method, templates and the repo check |
+| 1 | 13 Dec | Scrapling (official scraping skill and MCP server) and Dify (difyctl skill, MCP endpoint and CLI notes); skill-tree and description rules added to `techniques.md` |
 
 ## Licences
 
@@ -109,6 +116,7 @@ Each survey is listed in full, with commits and licences, in [`SOURCES.md`](SOUR
 
 | Licence | Copied material |
 |---|---|
-| *(none yet)* | |
+| BSD-3-Clause | scrapling-official (© Karim Shoair) |
+| Modified Apache-2.0 | difyctl (© LangGenius, Inc.; Apache-2.0 plus Dify's multi-tenant and logo conditions, which apply to self-hosting Dify) |
 
 Third-party assets fetched by these tools at install or run time (packages, models, data) keep their own licences.
