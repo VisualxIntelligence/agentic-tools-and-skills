@@ -8,6 +8,7 @@ A folder holds either the plugin as published (copied with its licence, or our o
 |---|---|---|---|
 | [`anthropic-knowledge-work-plugins/`](anthropic-knowledge-work-plugins/NOTES.md) | Role plugins (sales, legal, finance, HR, support, data…) with skills, commands and MCP connectors; several already on this account | `/plugin marketplace add anthropics/knowledge-work-plugins` | anthropics (Apache-2.0) |
 | [`anthropic-financial-services/`](anthropic-financial-services/NOTES.md) | 19 finance plugins: desks, single-job agents (pitch, earnings, KYC, month-end), LSEG and S&P Global data | `/plugin marketplace add anthropics/financial-services` | anthropics (Apache-2.0) |
+| [`deeptutor/`](deeptutor/NOTES.md) | **Copied.** 3 skills for DeepTutor, a self-hosted AI tutor: setup, RAG knowledge bases with retrieval evaluation, CLI | Copy the skills into `~/.claude/skills/` | HKUDS (Apache-2.0) |
 | [`impeccable/`](impeccable/NOTES.md) | UI design skill, 5 review subagents and **hooks on every edit** | `/plugin marketplace add pbakaus/impeccable` | pbakaus (Apache-2.0) |
 | [`text-to-cad/`](text-to-cad/NOTES.md) | 9 CAD skills: parametric parts, drawings, FEA, KiCad, slicing, Blender renders, robot descriptions | `/plugin marketplace add earthtojake/text-to-cad` | earthtojake (MIT) |
 | [`openseo/`](openseo/NOTES.md) | 12 SEO skills and the OpenSEO MCP (keywords, audits, local SEO, reports) | `/plugin marketplace add every-app/open-seo` | every-app (MIT) |

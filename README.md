@@ -47,6 +47,7 @@ When a skill lands, add a row here under its job with a link to its `NOTES.md`:
 | [`scrapling-official`](skills/scrapling-official/NOTES.md) | **Research.** Scrape and crawl websites with Scrapling: browser-fingerprinted HTTP, a stealth browser for bot-protected pages, adaptive parsing, spiders, and `--ai-targeted` cleaning against prompt injection |
 | [`agent-reach`](skills/agent-reach/NOTES.md) | **Research.** Read-only access to X, Reddit, YouTube transcripts, GitHub, job sites and Chinese platforms through one CLI |
 | [`aeo`](skills/aeo/NOTES.md) | **Research.** Measure and improve how answer engines (ChatGPT, AI Overviews, Perplexity, Claude) mention a brand, with honest, labelled numbers |
+| [`pipecat-pr-skills`](skills/pipecat-pr-skills/NOTES.md) | **Code.** Three git/PR skills from Pipecat: squash a messy branch, review comment prose, write PR descriptions |
 | [`security-audit`](skills/security-audit/NOTES.md) | **Code.** Cloudflare's defensive security reviewer: diff reviews in a session or CI, multi-agent full audits, threat models |
 | [`docling`](skills/docling/NOTES.md) | **Documents.** Convert PDFs (scanned too), Office files, HTML and audio to Markdown or JSON, for reading, extraction and RAG |
 | [`browser-use-skills`](skills/browser-use-skills/NOTES.md) | **Automation.** Five browser-use skills: drive a real browser, library and cloud references, isolated remote browsers, QA scoring |
@@ -70,7 +71,9 @@ Grouped in [`tools/README.md`](tools/README.md) as MCP servers, CLIs and scripts
 
 ## [`plugins/`](plugins/README.md) — Claude Code plugins
 
-All install from their own marketplaces; this repo keeps notes only.
+Most install from their own marketplaces, so this repo keeps notes; DeepTutor's is copied.
+
+- [`deeptutor/`](plugins/deeptutor/NOTES.md): copied. Setup, knowledge-base and CLI skills for the DeepTutor AI tutor.
 
 - [`anthropic-knowledge-work-plugins/`](plugins/anthropic-knowledge-work-plugins/NOTES.md): Anthropic's role plugins (several already on this account).
 - [`anthropic-financial-services/`](plugins/anthropic-financial-services/NOTES.md): Anthropic's finance plugins and single-job agents.
@@ -136,6 +139,8 @@ Each survey is listed in full, with commits and licences, in [`SOURCES.md`](SOUR
 | Licence | Copied material |
 |---|---|
 | BSD-3-Clause | scrapling-official (© Karim Shoair) |
+| BSD-2-Clause | pipecat-pr-skills (© Daily) |
+| Apache-2.0 | plugins/deeptutor (HKUDS) |
 | MIT | security-audit (© Cloudflare, Inc.), browser-use-skills (© Gregor Zunic), aeo (© Blue Whale Software, LLC), docling (© The Docling Contributors), agent-reach (© Agent Eyes) |
 | Modified Apache-2.0 | difyctl (© LangGenius, Inc.; Apache-2.0 plus Dify's multi-tenant and logo conditions, which apply to self-hosting Dify) |
 

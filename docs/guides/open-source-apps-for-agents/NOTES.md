@@ -34,7 +34,7 @@ The vault's idea: a business pays for an outcome, not a repo, so a free open-sou
 | 14 | [knadh/listmonk](https://github.com/knadh/listmonk) | Newsletters and mailing lists | AGPL-3.0 | Yes | Built-in MCP (`docs/.../apis/mcp.md`), API | This guide |
 | 15 | [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) | Social media scheduling | AGPL-3.0 | Yes | MCP, CLI, connectors (self-hosted too) | This guide |
 | 16 | [m-bain/whisperX](https://github.com/m-bain/whisperX) | Word-level speech transcription | BSD-2-Clause | Yes | CLI, Python | motion-tools-and-skills `tools/whisperx` |
-| 17 | [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat) | Framework for real-time voice agents | BSD-2-Clause | Yes | Python, CLI; user skills in the separate `pipecat-ai/skills` repo (the in-repo marketplace is contributor dev skills) | This guide |
+| 17 | [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat) | Framework for real-time voice agents | BSD-2-Clause | Yes | Python, CLI; user skills in the separate `pipecat-ai/skills` repo | [`skills/pipecat-pr-skills`](../../../skills/pipecat-pr-skills/NOTES.md) (3 contributor skills that work anywhere) |
 | 18 | [docling-project/docling](https://github.com/docling-project/docling) | Document conversion to Markdown/JSON | MIT | Yes | Skill, MCP, CLI | [`skills/docling`](../../../skills/docling/NOTES.md) |
 | 19 | [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | Node-based image and video generation | GPL-3.0 | Yes; models have their own licences | Comfy MCP (local or cloud) | motion-tools-and-skills (ComfyUI notes) |
 | 20 | [browser-use/browser-use](https://github.com/browser-use/browser-use) (two offers) | Browser control for agents, local or cloud | MIT | Yes (cloud usage is paid) | Skills, MCP, CLI | [`skills/browser-use-skills`](../../../skills/browser-use-skills/NOTES.md) |
@@ -48,7 +48,7 @@ The vault's idea: a business pays for an outcome, not a repo, so a free open-sou
 | 28 | [documenso/documenso](https://github.com/documenso/documenso) | E-signatures | AGPL-3.0 | Yes | API | This guide |
 | 29 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Design review for coding agents | Apache-2.0 | Yes | Plugin (skill, 5 subagents, hooks) | [`plugins/impeccable`](../../../plugins/impeccable/NOTES.md) |
 | 30 | [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | Agentic video production, 12 pipelines | AGPL-3.0 | Yes; share modifications you serve | 141 skill files for coding agents | Candidate for motion-tools-and-skills |
-| 31 | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | Personal AI tutor on course material | Apache-2.0 | Yes | Plugin (3 skills), MCP services store, CLI | This guide |
+| 31 | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | Personal AI tutor on course material | Apache-2.0 | Yes | Plugin (3 skills), MCP services store, CLI | [`plugins/deeptutor`](../../../plugins/deeptutor/NOTES.md) |
 | 32 | [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) | Bot team with a virtual machine | Apache-2.0 | Yes | stdio MCP server; 12 skills specific to the app | This guide |
 | 33 | [earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad) | Design physical parts with AI | MIT | Yes | Plugin (9 skills), MCP | [`plugins/text-to-cad`](../../../plugins/text-to-cad/NOTES.md) |
 | 34 | [lfnovo/open-notebook](https://github.com/lfnovo/open-notebook) | NotebookLM alternative (sources, chat, podcasts) | MIT | Yes | MCP server, API | This guide |

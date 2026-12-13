@@ -32,7 +32,7 @@ A blank row to copy is in [`docs/templates/SOURCES-row.md`](docs/templates/SOURC
 | 14 | [knadh/listmonk](https://github.com/knadh/listmonk) | Newsletters with built-in MCP | AGPL-3.0 | `185b0a6` | Guide row only |
 | 15 | [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) | Social scheduling with MCP and CLI | AGPL-3.0 | `3319799` | Guide row only |
 | 16 | [m-bain/whisperX](https://github.com/m-bain/whisperX) | Word-level transcription | BSD-2-Clause | `8d8e43b` | Not copied: already in motion-tools-and-skills (`tools/whisperx`) |
-| 17 | [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat) | Real-time voice agent framework | BSD-2-Clause | `86d7841` | Guide row only; its in-repo skills are contributor tools |
+| 17 | [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat) | Real-time voice agent framework | BSD-2-Clause | `86d7841` | [`skills/pipecat-pr-skills/`](skills/pipecat-pr-skills/NOTES.md) (3 of 12 contributor skills that work in any repo) |
 | 18 | [docling-project/docling](https://github.com/docling-project/docling) | Document conversion, skill, MCP | MIT (© The Docling Contributors) | `8020a63` | [`skills/docling/`](skills/docling/NOTES.md) |
 | 19 | [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | Image and video generation nodes | GPL-3.0 | `6fe8a34` | Not copied: already in motion-tools-and-skills |
 | 20 | [browser-use/browser-use](https://github.com/browser-use/browser-use) | Browser control for agents: skills, MCP, CLI | MIT (© Gregor Zunic) | `b9e1469` | [`skills/browser-use-skills/`](skills/browser-use-skills/NOTES.md) (5 of 6 skills; `x402` left out) |
@@ -40,13 +40,13 @@ A blank row to copy is in [`docs/templates/SOURCES-row.md`](docs/templates/SOURC
 | 22 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | Web → Markdown service, MCP, skills | AGPL-3.0 | `30db9e2` | [`tools/firecrawl/`](tools/firecrawl/NOTES.md) (notes only) |
 | 23 | [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) | Omnichannel support inbox | MIT + commercial `enterprise/` | `f2f360b` | Guide row only |
 | 24 | [twentyhq/twenty](https://github.com/twentyhq/twenty) | Open CRM with MCP and agent skills | AGPL-3.0 + some commercial files | `42abf1a` | Guide row only (agent skills are AGPL and for building Twenty apps) |
-| 25 | [activepieces/activepieces](https://github.com/activepieces/activepieces) | Workflow automation with built-in MCP | MIT + commercial `ee` | `d04eb57` | [`tools/activepieces/`](tools/activepieces/NOTES.md) (notes only) |
+| 25 | [activepieces/activepieces](https://github.com/activepieces/activepieces) | Workflow automation with built-in MCP | MIT + commercial `ee` | `d04eb57` | [`tools/activepieces/`](tools/activepieces/NOTES.md) (notes only). Not copied: its `.agents/skills/` are mostly other projects' skills (Vercel's agent-browser, Mintlify, evlog, Anthropic's mcp-builder), whose licences are their authors' |
 | 26 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | HTML → video, skills and plugin | Apache-2.0 | `bd4bcc4` | Not copied: already in motion-tools-and-skills |
 | 27 | [formbricks/formbricks](https://github.com/formbricks/formbricks) | Surveys | AGPL-3.0 + commercial `ee`; some packages MIT | `e262c28` | Guide row only |
 | 28 | [documenso/documenso](https://github.com/documenso/documenso) | E-signatures | AGPL-3.0 | `d95266f` | Guide row only |
 | 29 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Design review plugin for coding agents | Apache-2.0 | `6a5c946` | [`plugins/impeccable/`](plugins/impeccable/NOTES.md) (notes only) |
 | 30 | [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | Agentic video production | AGPL-3.0 | `816c0f8` | Guide row only; candidate for motion-tools-and-skills |
-| 31 | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | AI tutor with plugin and MCP store | Apache-2.0 | `1961fbe` | Guide row only |
+| 31 | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | AI tutor with plugin and MCP store | Apache-2.0 | `1961fbe` | [`plugins/deeptutor/`](plugins/deeptutor/NOTES.md) (copied) |
 | 32 | [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) | Bot team with a VM; stdio MCP | Apache-2.0 | `c02f615` | Guide row only (its skills are app-specific) |
 | 33 | [earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad) | CAD plugin with 9 skills and MCP | MIT | `644b13f` | [`plugins/text-to-cad/`](plugins/text-to-cad/NOTES.md) (notes only) |
 | 34 | [lfnovo/open-notebook](https://github.com/lfnovo/open-notebook) | NotebookLM alternative with MCP | MIT | `214788a` | Guide row only |

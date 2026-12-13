@@ -30,6 +30,7 @@ Code review, debugging, testing, refactoring, architecture, deployment.
 
 | Skill | Does | Needs | Source |
 |---|---|---|---|
+| [`pipecat-pr-skills`](pipecat-pr-skills/NOTES.md) | Pack of 3 for any git repo: regroup a messy branch into logical commits, check comments describe the code not the change, write a PR description for a reviewer coming in cold | git; `gh` for PR descriptions | pipecat-ai/pipecat (BSD-2-Clause) |
 | [`security-audit`](security-audit/NOTES.md) | Defensive security review of code: guidance, diff review in a session or CI, multi-agent full audits with a report, threat-model drafts | A harness with subagents; Node 18+, git | cloudflare/security-audit-skill (MIT) |
 
 ## Data, documents and files
