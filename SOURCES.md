@@ -2,7 +2,7 @@
 
 The repositories surveyed for this collection, what was taken from each, and under which licence. Every copied folder carries its upstream `LICENSE` file and a `NOTES.md` naming the source commit.
 
-Surveys so far: 13 December 2026 (1–2).
+Surveys so far: 13 December 2026 (1–2: Scrapling and Dify; 3–43: the 41 other repos named in "The GitHub Repo Offer Vault", summarised in [`docs/guides/open-source-apps-for-agents/`](docs/guides/open-source-apps-for-agents/NOTES.md)).
 
 ## How to add a row
 
@@ -18,3 +18,47 @@ A blank row to copy is in [`docs/templates/SOURCES-row.md`](docs/templates/SOURC
 |---|---|---|---|---|---|
 | 1 | [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | Adaptive web-scraping framework: fetchers, stealth browser, parser, spiders, CLI, MCP server and an official agent skill | BSD-3-Clause (© Karim Shoair) | `d36a41d` | [`skills/scrapling-official/`](skills/scrapling-official/NOTES.md) (the agent skill, folder renamed); [`tools/scrapling-mcp/`](tools/scrapling-mcp/NOTES.md) (notes only); prompt-injection rule in [`docs/techniques.md`](docs/techniques.md#11-rules-learnt-from-surveys). Not copied: the packaged `.zip` (same files), the docs site (covered by the skill's `references/`) |
 | 2 | [langgenius/dify](https://github.com/langgenius/dify) | Self-hostable LLM app platform: workflows, RAG, agents, plugins; MCP endpoint and difyctl CLI | Modified Apache-2.0 (© LangGenius, Inc.; no multi-tenant service without a licence, keep the console logo) | `1d0521d` | [`skills/difyctl/`](skills/difyctl/NOTES.md); [`tools/dify/`](tools/dify/NOTES.md) (notes only); skill-tree and description rules in [`docs/techniques.md`](docs/techniques.md#11-rules-learnt-from-surveys). Not copied: six internal dev skills in `.agents/skills/` (scoped to Dify's own codebase), `dify-agent`, `connectors/` |
+| 3 | [every-app/open-seo](https://github.com/every-app/open-seo) | Semrush/Ahrefs alternative with MCP and an SEO plugin | MIT | `e00d5d6` | [`plugins/openseo/`](plugins/openseo/NOTES.md) (notes only) |
+| 4 | [mutonby/openshorts](https://github.com/mutonby/openshorts) | Long video → 9:16 clips, MCP | MIT, except `cloud/` | `8779f2e` | Not copied: video, already in motion-tools-and-skills (`tools/openshorts`) |
+| 5 | [presenton/presenton](https://github.com/presenton/presenton) | AI presentation generator with built-in MCP | Apache-2.0 | `2c23259` | Guide row only |
+| 6 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | Local voice cloning, TTS and dubbing; MCP, skills | AGPL-3.0 | `a9855fc` | Guide row only; candidate for motion-tools-and-skills |
+| 7 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | Multi-agent security audit skill | MIT (© Cloudflare, Inc.) | `b76cf16` | [`skills/security-audit/`](skills/security-audit/NOTES.md) |
+| 8 | [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) | Role plugins marketplace | Apache-2.0 (© Anthropic) | `ac1fedc` | [`plugins/anthropic-knowledge-work-plugins/`](plugins/anthropic-knowledge-work-plugins/NOTES.md) (notes only) |
+| 9 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Read-only platform access CLI, skill and MCP | MIT (© Agent Eyes) | `3bf3f00` | [`skills/agent-reach/`](skills/agent-reach/NOTES.md) |
+| 10 | [metabase/metabase](https://github.com/metabase/metabase) | BI dashboards with built-in MCP | AGPL-3.0 + commercial enterprise | `5e1e69a` | Guide row only |
+| 11 | [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) | Document archive with OCR | GPL-3.0 | `8afd3d5` | Guide row only (no agent material) |
+| 12 | [invoiceninja/invoiceninja](https://github.com/invoiceninja/invoiceninja) | Invoicing with built-in MCP | **Elastic-2.0** | `40a67c4` | Guide row only |
+| 13 | [dubinc/dub](https://github.com/dubinc/dub) | Short links and attribution | AGPL-3.0 + commercial `ee` | `d491d09` | Guide row only |
+| 14 | [knadh/listmonk](https://github.com/knadh/listmonk) | Newsletters with built-in MCP | AGPL-3.0 | `185b0a6` | Guide row only |
+| 15 | [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) | Social scheduling with MCP and CLI | AGPL-3.0 | `3319799` | Guide row only |
+| 16 | [m-bain/whisperX](https://github.com/m-bain/whisperX) | Word-level transcription | BSD-2-Clause | `8d8e43b` | Not copied: already in motion-tools-and-skills (`tools/whisperx`) |
+| 17 | [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat) | Real-time voice agent framework | BSD-2-Clause | `86d7841` | Guide row only; its in-repo skills are contributor tools |
+| 18 | [docling-project/docling](https://github.com/docling-project/docling) | Document conversion, skill, MCP | MIT (© The Docling Contributors) | `8020a63` | [`skills/docling/`](skills/docling/NOTES.md) |
+| 19 | [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | Image and video generation nodes | GPL-3.0 | `6fe8a34` | Not copied: already in motion-tools-and-skills |
+| 20 | [browser-use/browser-use](https://github.com/browser-use/browser-use) | Browser control for agents: skills, MCP, CLI | MIT (© Gregor Zunic) | `b9e1469` | [`skills/browser-use-skills/`](skills/browser-use-skills/NOTES.md) (5 of 6 skills; `x402` left out) |
+| 21 | [anthropics/financial-services](https://github.com/anthropics/financial-services) | Finance plugins and agents marketplace | Apache-2.0 (© Anthropic) | `18162e3` | [`plugins/anthropic-financial-services/`](plugins/anthropic-financial-services/NOTES.md) (notes only) |
+| 22 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | Web → Markdown service, MCP, skills | AGPL-3.0 | `30db9e2` | [`tools/firecrawl/`](tools/firecrawl/NOTES.md) (notes only) |
+| 23 | [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) | Omnichannel support inbox | MIT + commercial `enterprise/` | `f2f360b` | Guide row only |
+| 24 | [twentyhq/twenty](https://github.com/twentyhq/twenty) | Open CRM with MCP and agent skills | AGPL-3.0 + some commercial files | `42abf1a` | Guide row only (agent skills are AGPL and for building Twenty apps) |
+| 25 | [activepieces/activepieces](https://github.com/activepieces/activepieces) | Workflow automation with built-in MCP | MIT + commercial `ee` | `d04eb57` | [`tools/activepieces/`](tools/activepieces/NOTES.md) (notes only) |
+| 26 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | HTML → video, skills and plugin | Apache-2.0 | `bd4bcc4` | Not copied: already in motion-tools-and-skills |
+| 27 | [formbricks/formbricks](https://github.com/formbricks/formbricks) | Surveys | AGPL-3.0 + commercial `ee`; some packages MIT | `e262c28` | Guide row only |
+| 28 | [documenso/documenso](https://github.com/documenso/documenso) | E-signatures | AGPL-3.0 | `d95266f` | Guide row only |
+| 29 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Design review plugin for coding agents | Apache-2.0 | `6a5c946` | [`plugins/impeccable/`](plugins/impeccable/NOTES.md) (notes only) |
+| 30 | [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | Agentic video production | AGPL-3.0 | `816c0f8` | Guide row only; candidate for motion-tools-and-skills |
+| 31 | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | AI tutor with plugin and MCP store | Apache-2.0 | `1961fbe` | Guide row only |
+| 32 | [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) | Bot team with a VM; stdio MCP | Apache-2.0 | `c02f615` | Guide row only (its skills are app-specific) |
+| 33 | [earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad) | CAD plugin with 9 skills and MCP | MIT | `644b13f` | [`plugins/text-to-cad/`](plugins/text-to-cad/NOTES.md) (notes only) |
+| 34 | [lfnovo/open-notebook](https://github.com/lfnovo/open-notebook) | NotebookLM alternative with MCP | MIT | `214788a` | Guide row only |
+| 35 | [dgtlmoon/changedetection.io](https://github.com/dgtlmoon/changedetection.io) | Page change monitoring with built-in MCP | Apache-2.0 | `daaacc4` | [`tools/changedetection-io/`](tools/changedetection-io/NOTES.md) (notes only) |
+| 36 | [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) | Uptime monitoring | MIT | `428b508` | Guide row only |
+| 37 | [ActivityWatch/activitywatch](https://github.com/ActivityWatch/activitywatch) | Local time tracking | MPL-2.0 | `30b0686` | Guide row only (no agent material) |
+| 38 | [elmohq/elmo](https://github.com/elmohq/elmo) | AEO/GEO visibility tracking, skill, MCP | MIT (© Blue Whale Software, LLC) | `6a17993` | [`skills/aeo/`](skills/aeo/NOTES.md) |
+| 39 | [blakeblackshear/frigate](https://github.com/blakeblackshear/frigate) | Camera recorder with object detection | MIT | `b466fed` | Guide row only (no agent material) |
+| 40 | [inventree/InvenTree](https://github.com/inventree/InvenTree) | Inventory management | MIT | `d3b7dc9` | Guide row only (no agent material) |
+| 41 | [baptisteArno/typebot.io](https://github.com/baptisteArno/typebot.io) | Chatbot builder | **FSL-1.1** (Apache-2.0 after 2 years) | `545b2df` | Guide row only |
+| 42 | [traccar/traccar](https://github.com/traccar/traccar) | GPS fleet tracking | Apache-2.0 | `5b477ef` | Guide row only |
+| 43 | [frappe/hrms](https://github.com/frappe/hrms) | HR and payroll | GPL-3.0 | `557e5b1` | Guide row only (no agent material) |
+| — | D4Vinci/Scrapling, langgenius/dify | Also in the vault | | | Already surveyed as #1 and #2 |
+
+Not copied from any repo above: internal dev skills kept in `.claude/skills/` or `.agents/skills/` (they work only on that repo's own code), and contributor-only plugin marketplaces (Pipecat's `pipecat-dev`).

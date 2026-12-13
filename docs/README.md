@@ -6,5 +6,6 @@
 | [`choosing-a-skill.md`](choosing-a-skill.md) | **Which skill to use and install.** One default per job, when to use the others, and a starter set for `~/.claude/skills/`. Fills in as skills are added. |
 | [`reference-only.md`](reference-only.md) | Useful material that could not be copied here (no licence, or third-party content inside a licensed repo), with what it does and where to find it upstream. |
 | [`templates/`](templates/README.md) | Starting points: `NOTES.md` (copied, link-only, own), `SKILL.md`, a subagent file and a `SOURCES.md` row. |
-| `guides/` | Guides and method write-ups, one folder each with a `NOTES.md`. *(none yet)* |
+| `guides/` | Guides and method write-ups, one folder each with a `NOTES.md`. |
+| [`guides/open-source-apps-for-agents/`](guides/open-source-apps-for-agents/NOTES.md) | 43 open-source apps from "The GitHub Repo Offer Vault": what each is, the licence question for client work, and how an agent connects. Our own writing. |
 | `research/` | Studies and surveys, one folder each with a `NOTES.md`. *(none yet)* |

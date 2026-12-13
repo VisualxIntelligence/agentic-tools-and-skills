@@ -20,4 +20,13 @@ To unlock any item, open an issue on the upstream repo asking the author to add 
 
 ---
 
-*(no entries yet)*
+## 1. The GitHub Repo Offer Vault — third-party content, not a repo
+
+"The GitHub Repo Offer Vault: 44 Paid Offers Built on Free Open-Source Repos", a public Notion page by AI Operator Academy ([link](https://western-caravel-777.notion.site/The-GitHub-Repo-Offer-Vault-44-Paid-Offers-Built-on-Free-Open-Source-Repos-4324fd47b96f81b7b7bcd602143da34e)), read 13 December 2026. No licence; the writing, offers, prices, lead signals and outreach proofs belong to its author.
+
+| What | Where | Why it is useful |
+|---|---|---|
+| 44 service offers, each built on an open-source repo, with a buyer, a price, a lead signal and a "proof" to send first | The page's seven "Round" tables | Ideas for productised AI services. The repos themselves are surveyed, with licences and agent entry points, in [`guides/open-source-apps-for-agents/`](guides/open-source-apps-for-agents/NOTES.md) |
+| The "free repo model" (repo → outcome → buyer → proof → price) | "The Core Idea" section | A framing for pitching an outcome instead of a tool |
+
+The page recommends a lead-search service (treg) and links to a paid community; neither was reviewed.

@@ -109,3 +109,9 @@ Each rule names the survey and source it came from (see [`../SOURCES.md`](../SOU
 **An agent login should not block** (survey 1, difyctl). Device-flow login runs with `--no-wait`: the agent prints the URL and code, ends its turn, and resumes when the human replies. No polling, no sleeping, no token pasted into the chat.
 
 **Clean web content before the agent reads it** (survey 1, Scrapling). Pages can hide instructions in text the reader never sees. Scrapling's `--ai-targeted` mode and its MCP server keep only the main content and strip hidden elements, `aria-hidden` text, comments, `<template>` tags and zero-width characters. Any skill or tool here that feeds web pages to an agent should do the same, or say that it doesn't.
+
+**Copy, don't symlink, a skill that runs long jobs** (survey 2, Cloudflare's security-audit). A symlinked skill changes when the repo is pulled; an audit running for hours would then mix two versions. The skill's planner warns when it finds a symlink or uncommitted changes. Symlinks are fine for short skills you want kept in step with this repo; copy (`cp -rL`) anything that runs for long.
+
+**Split read tools from write tools** (survey 2, changedetection.io and Metabase MCP servers). The better servers group tools by what they can change, scope every call to the signed-in user, and let an admin turn write tools off or issue read-only tokens. Give an agent read-only access first and add writes when the job needs them.
+
+**Don't let a web page onboard your agent** (survey 2, Firecrawl's README). Some services suggest an agent fetch a remote `SKILL.md` to sign its user up. That hands a web page instructions over the agent and the account. Create accounts and keys yourself, and install skills from a pinned copy you have read.

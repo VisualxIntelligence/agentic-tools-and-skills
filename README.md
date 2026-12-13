@@ -45,6 +45,11 @@ When a skill lands, add a row here under its job with a link to its `NOTES.md`:
 | Skill | Does |
 |---|---|
 | [`scrapling-official`](skills/scrapling-official/NOTES.md) | **Research.** Scrape and crawl websites with Scrapling: browser-fingerprinted HTTP, a stealth browser for bot-protected pages, adaptive parsing, spiders, and `--ai-targeted` cleaning against prompt injection |
+| [`agent-reach`](skills/agent-reach/NOTES.md) | **Research.** Read-only access to X, Reddit, YouTube transcripts, GitHub, job sites and Chinese platforms through one CLI |
+| [`aeo`](skills/aeo/NOTES.md) | **Research.** Measure and improve how answer engines (ChatGPT, AI Overviews, Perplexity, Claude) mention a brand, with honest, labelled numbers |
+| [`security-audit`](skills/security-audit/NOTES.md) | **Code.** Cloudflare's defensive security reviewer: diff reviews in a session or CI, multi-agent full audits, threat models |
+| [`docling`](skills/docling/NOTES.md) | **Documents.** Convert PDFs (scanned too), Office files, HTML and audio to Markdown or JSON, for reading, extraction and RAG |
+| [`browser-use-skills`](skills/browser-use-skills/NOTES.md) | **Automation.** Five browser-use skills: drive a real browser, library and cloud references, isolated remote browsers, QA scoring |
 | [`difyctl`](skills/difyctl/NOTES.md) | **Automation.** Build, test and publish Dify Workflow and Chatflow apps and run any Dify operation, through difyctl or Dify's MCP tools, with human approval at each stage |
 
 ## [`agents/`](agents/README.md) — subagents
@@ -58,11 +63,20 @@ Grouped in [`tools/README.md`](tools/README.md) as MCP servers, CLIs and scripts
 **MCP servers**
 
 - [`scrapling-mcp/`](tools/scrapling-mcp/NOTES.md): scraping and a stealth browser as 17 MCP tools, with hidden-text cleaning; stdio, or HTTP only with a token.
+- [`firecrawl/`](tools/firecrawl/NOTES.md): web pages to Markdown for agents, cloud (with a free keyless tier) or local; AGPL server.
+- [`activepieces/`](tools/activepieces/NOTES.md): automation platform whose built-in MCP lets Claude build and test flows across 280+ apps.
+- [`changedetection-io/`](tools/changedetection-io/NOTES.md): page-change monitoring with a built-in MCP server, read and write tools split.
 - [`dify/`](tools/dify/NOTES.md): Dify's MCP endpoint and the difyctl CLI for running and building Dify apps, and the licence terms for self-hosting Dify.
 
 ## [`plugins/`](plugins/README.md) — Claude Code plugins
 
-Nothing added yet.
+All install from their own marketplaces; this repo keeps notes only.
+
+- [`anthropic-knowledge-work-plugins/`](plugins/anthropic-knowledge-work-plugins/NOTES.md): Anthropic's role plugins (several already on this account).
+- [`anthropic-financial-services/`](plugins/anthropic-financial-services/NOTES.md): Anthropic's finance plugins and single-job agents.
+- [`impeccable/`](plugins/impeccable/NOTES.md): UI design review with subagents and hooks that run on every edit.
+- [`text-to-cad/`](plugins/text-to-cad/NOTES.md): physical parts, drawings, KiCad and print preparation.
+- [`openseo/`](plugins/openseo/NOTES.md): SEO research and audits through OpenSEO's MCP.
 
 ## [`starters/`](starters/README.md) — templates to build on
 
@@ -79,6 +93,10 @@ Nothing added yet.
 - [`techniques.md`](docs/techniques.md): the working rules for skills, subagents and tools.
 - [`choosing-a-skill.md`](docs/choosing-a-skill.md): one default skill per job, and a starter set to keep installed.
 - [`reference-only.md`](docs/reference-only.md): useful material that could **not** be copied (no licence, or third-party content), with where to find it.
+
+**Guides**
+
+- [`guides/open-source-apps-for-agents/`](docs/guides/open-source-apps-for-agents/NOTES.md): 43 open-source apps from the "GitHub Repo Offer Vault": what each is, whether its licence lets you run it for clients, and how an agent connects (MCP, skill, plugin, API).
 
 **Templates**
 
@@ -103,6 +121,7 @@ Each survey is listed in full, with commits and licences, in [`SOURCES.md`](SOUR
 | # | Date (2026) | Added |
 |---|---|---|
 | 0 | 13 Dec | Repo set up: folder layout, method, templates and the repo check |
+| 2 | 13 Dec | The 41 other repos of "The GitHub Repo Offer Vault": five skills (Cloudflare security audit, browser-use, AEO, Docling, Agent-Reach), five plugin notes, three tool notes and a licence-and-entry-point guide to all 43 |
 | 1 | 13 Dec | Scrapling (official scraping skill and MCP server) and Dify (difyctl skill, MCP endpoint and CLI notes); skill-tree and description rules added to `techniques.md` |
 
 ## Licences
@@ -117,6 +136,7 @@ Each survey is listed in full, with commits and licences, in [`SOURCES.md`](SOUR
 | Licence | Copied material |
 |---|---|
 | BSD-3-Clause | scrapling-official (© Karim Shoair) |
+| MIT | security-audit (© Cloudflare, Inc.), browser-use-skills (© Gregor Zunic), aeo (© Blue Whale Software, LLC), docling (© The Docling Contributors), agent-reach (© Agent Eyes) |
 | Modified Apache-2.0 | difyctl (© LangGenius, Inc.; Apache-2.0 plus Dify's multi-tenant and logo conditions, which apply to self-hosting Dify) |
 
 Third-party assets fetched by these tools at install or run time (packages, models, data) keep their own licences.

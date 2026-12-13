@@ -11,6 +11,9 @@ Servers that give an agent access to an app or service.
 | Folder | What it does | Transport / install | Auth | Source |
 |---|---|---|---|---|
 | [`scrapling-mcp/`](scrapling-mcp/NOTES.md) | 17 tools for scraping and a stealth browser: one-shot and session fetches, page actions, JavaScript, screenshots, network history, saved login state; strips hidden prompt-injection text | stdio (or Streamable HTTP with a required token); `pip install "scrapling[ai]"` or Docker | None in stdio | D4Vinci/Scrapling (BSD-3-Clause) |
+| [`firecrawl/`](firecrawl/NOTES.md) | Web pages → Markdown and data for agents: scrape, crawl, map, search; cloud, keyless tier or a local binary | `npx -y firecrawl-mcp`; CLI; `firecrawl-local` | `FIRECRAWL_API_KEY` (cloud) | firecrawl/firecrawl (AGPL-3.0) |
+| [`activepieces/`](activepieces/NOTES.md) | Built-in MCP for building and testing automation flows across 280+ apps; pieces also usable as MCP tools | Streamable HTTP at `/mcp/platform` on your instance | OAuth | activepieces/activepieces (MIT core + commercial `ee`) |
+| [`changedetection-io/`](changedetection-io/NOTES.md) | Built-in MCP for page-change monitoring: watches, diffs, history, screenshots, notifications; read and write tools split | Your instance; token per client | Token with per-area permissions | dgtlmoon/changedetection.io (Apache-2.0) |
 | [`dify/`](dify/NOTES.md) | Dify's own MCP endpoint (`dify_find`, `dify_read`, `dify_write`, `dify_destructive`, `dify_skill`) and the difyctl CLI: run Dify workflow and chatflow apps, manage plugins, models and credentials; plus notes on self-hosting Dify | Streamable HTTP at `/openapi/v1/mcp`; difyctl from GitHub releases | Personal access token (`dpat_…`) | langgenius/dify (modified Apache-2.0) |
 
 ## CLIs and scripts

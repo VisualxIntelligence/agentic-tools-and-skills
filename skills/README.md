@@ -13,6 +13,8 @@ Web and document research, competitor and market briefs, source checking, summar
 | Skill | Does | Needs | Source |
 |---|---|---|---|
 | [`scrapling-official`](scrapling-official/NOTES.md) | Scrape and crawl websites with Scrapling: HTTP with real browser fingerprints, a stealth browser that passes Cloudflare checks, adaptive parsing, concurrent spiders, prompt-injection cleaning, RAG feeding | Python 3.10+, `scrapling[all]`; browsers via `scrapling install` | D4Vinci/Scrapling (BSD-3-Clause) |
+| [`agent-reach`](agent-reach/NOTES.md) | Read-only research across X, Reddit, YouTube transcripts, GitHub, job sites and Chinese platforms through one CLI; never signs in for you | `agent-reach` CLI (install from GitHub, not PyPI) | Panniantong/Agent-Reach (MIT) |
+| [`aeo`](aeo/NOTES.md) | Answer-engine optimisation: measure and improve how ChatGPT, AI Overviews, Perplexity, Claude and others mention a brand, with labelled numbers and rates over many runs | An Elmo instance for measurement (or manual sampling) | elmohq/elmo (MIT) |
 
 ## Writing and content
 
@@ -28,7 +30,7 @@ Code review, debugging, testing, refactoring, architecture, deployment.
 
 | Skill | Does | Needs | Source |
 |---|---|---|---|
-| *(none yet)* | | | |
+| [`security-audit`](security-audit/NOTES.md) | Defensive security review of code: guidance, diff review in a session or CI, multi-agent full audits with a report, threat-model drafts | A harness with subagents; Node 18+, git | cloudflare/security-audit-skill (MIT) |
 
 ## Data, documents and files
 
@@ -36,7 +38,7 @@ Spreadsheets, PDFs, Word and PowerPoint files, data cleaning and analysis.
 
 | Skill | Does | Needs | Source |
 |---|---|---|---|
-| *(none yet)* | | | |
+| [`docling`](docling/NOTES.md) | Convert PDFs (including scanned), Office files, HTML, images and audio to Markdown or JSON; extraction, chunking for RAG | `pip install docling` | docling-project/docling (MIT) |
 
 ## Automation and orchestration
 
@@ -45,6 +47,7 @@ Multi-step workflows, scheduled jobs, browser and computer use, delegating to su
 | Skill | Does | Needs | Source |
 |---|---|---|---|
 | [`difyctl`](difyctl/NOTES.md) | Operate a Dify server through difyctl or Dify's MCP tools: find and run operations, and build, test and publish Workflow and Chatflow apps through a spec → plan → build → hand-over flow with human gates | A Dify server; difyctl or the Dify MCP endpoint | langgenius/dify (modified Apache-2.0) |
+| [`browser-use-skills`](browser-use-skills/NOTES.md) | Pack of 5: drive a real browser from Python helpers (local Chrome or cloud), the browser-use library reference, cloud API reference, isolated remote browsers, and 1–5 QA scoring of a site | `browser-use` CLI 1.x; Browser Use Cloud for `qa`, `cloud`, `remote-browser` | browser-use/browser-use (MIT) |
 
 ## Evals, review and QA
 

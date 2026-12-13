@@ -9,6 +9,12 @@ Update it whenever a skill is added that overlaps with one already here. Also ch
 | Job | Default | Use instead when… |
 |---|---|---|
 | **Scrape, crawl or extract data from a website** | [`scrapling-official`](../skills/scrapling-official/NOTES.md) | you are signed in to the site as yourself and need to click through it → a browser tool (Claude in Chrome, the built-in browser); the site has an API or export → use that |
+| **Read X, Reddit, YouTube transcripts or Chinese platforms** | [`agent-reach`](../skills/agent-reach/NOTES.md) | public pages a plain fetch can read → your own fetch tool |
+| **Drive a browser from Claude Code** (forms, testing, JavaScript pages) | [`browser-use-skills/browser-use`](../skills/browser-use-skills/NOTES.md) | you are in the Claude desktop app or Chrome → their built-in browsers; bulk extraction → `scrapling-official` |
+| **QA-score a website or app** | [`browser-use-skills/qa`](../skills/browser-use-skills/NOTES.md) (Browser Use Cloud) | design critique rather than function → the [Impeccable](../plugins/impeccable/NOTES.md) plugin or the account's `design-audit` |
+| **Security review of code** | [`security-audit`](../skills/security-audit/NOTES.md) | the account's `security-review` covers web-app checklists; use `security-audit` for audits and diff reviews with evidence |
+| **Read or convert documents** (scanned PDFs, Office files, batches) | [`docling`](../skills/docling/NOTES.md) | a single ordinary PDF → the Claude app's own reading or the `pdf-reading` skill |
+| **Visibility in AI answers (AEO/GEO)** | [`aeo`](../skills/aeo/NOTES.md) | classic keyword SEO → the [OpenSEO](../plugins/openseo/NOTES.md) plugin, whose two `ai-*` skills overlap with `aeo` |
 | **Build or run Dify workflow and chatflow apps** | [`difyctl`](../skills/difyctl/NOTES.md) | — |
 
 ## Starter set
