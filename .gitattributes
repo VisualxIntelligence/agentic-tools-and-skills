@@ -1,0 +1,19 @@
+# Normalise line endings (the working copy may live on Windows)
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Binary assets
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.pdf binary
+*.zip binary
+*.skill binary
+*.ttf binary
+*.otf binary
+*.woff binary
+*.woff2 binary

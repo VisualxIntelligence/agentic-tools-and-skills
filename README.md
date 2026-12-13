@@ -1,0 +1,114 @@
+# agentic-tools-and-skills
+
+Agent skills, subagents, tools, plugins, starters and prompts for getting real work done with AI agents (Claude Code, the Claude apps and the Agent SDK).
+
+- **Skills:** `SKILL.md` folders that teach an agent one job well: research, writing, code, documents, automation, evals and publishing.
+- **Agents and tools:** subagent definitions, MCP servers, CLIs and scripts the agent calls.
+- **The standard it is held to:** every item says what it does, when to use it, what it needs, what was tested and under which licence.
+
+Everything copied here keeps its upstream licence. Every folder has a `NOTES.md` that says what it does, when to use it, what it needs and what was changed. Where each piece came from is in [`SOURCES.md`](SOURCES.md).
+
+## Start here
+
+1. **Read [`docs/techniques.md`](docs/techniques.md).** The working rules for skills, subagents and tools that hold across everything here.
+2. **Pick a skill** from the tables below, or from [`docs/choosing-a-skill.md`](docs/choosing-a-skill.md) (one default per job), and install it (see [Using a skill](#using-a-skill)).
+3. **Adding something?** Follow [`CONTRIBUTING.md`](CONTRIBUTING.md): where it goes, the `NOTES.md` template, licence rules and the check to run before you commit.
+4. **Check [`docs/reference-only.md`](docs/reference-only.md)** before reusing anything that isn't here: it lists useful material that could not be copied, and why.
+
+## What's inside
+
+| Folder | Holds |
+|---|---|
+| [`skills/`](skills/README.md) | Agent skills (`SKILL.md` + references, scripts, assets) |
+| [`agents/`](agents/README.md) | Subagent definitions and multi-agent patterns |
+| [`tools/`](tools/README.md) | MCP servers, CLIs and scripts that agents call |
+| [`plugins/`](plugins/README.md) | Claude Code plugins and marketplaces: skills, commands, agents, hooks and MCP servers bundled to install together |
+| [`starters/`](starters/README.md) | Agent apps, harnesses and project templates to build on |
+| [`prompts/`](prompts/README.md) | System prompts, briefs and prompt patterns |
+| [`docs/`](docs/README.md) | Method, guides, research and templates |
+| [`scripts/`](scripts/check_repo.py) | `check_repo.py`: the repo's own consistency and secrets check |
+
+## [`skills/`](skills/README.md) — agent skills
+
+Nothing added yet. Skills are grouped by job in [`skills/README.md`](skills/README.md):
+
+- **Research and analysis**
+- **Writing and content**
+- **Code and engineering**
+- **Data, documents and files**
+- **Automation and orchestration**
+- **Evals, review and QA**
+- **Publishing and selling skills**
+
+When a skill lands, add a row here under its job with a link to its `NOTES.md`:
+
+| Skill | Does |
+|---|---|
+| *(none yet)* | |
+
+## [`agents/`](agents/README.md) — subagents
+
+Nothing added yet. Subagent definitions (`<name>.md` with frontmatter) and the patterns for using them together (orchestrator and workers, critic loops, parallel research).
+
+## [`tools/`](tools/README.md) — MCP servers, CLIs and scripts
+
+Nothing added yet. Grouped in [`tools/README.md`](tools/README.md) as MCP servers, CLIs and scripts, evals and testing, and memory and context.
+
+## [`plugins/`](plugins/README.md) — Claude Code plugins
+
+Nothing added yet.
+
+## [`starters/`](starters/README.md) — templates to build on
+
+Nothing added yet.
+
+## [`prompts/`](prompts/README.md) — prompts and briefs
+
+Nothing added yet.
+
+## [`docs/`](docs/README.md) — method, guides and research
+
+**Method**
+
+- [`techniques.md`](docs/techniques.md): the working rules for skills, subagents and tools.
+- [`choosing-a-skill.md`](docs/choosing-a-skill.md): one default skill per job, and a starter set to keep installed.
+- [`reference-only.md`](docs/reference-only.md): useful material that could **not** be copied (no licence, or third-party content), with where to find it.
+
+**Templates**
+
+- [`templates/`](docs/templates/README.md): `NOTES.md` for copied and own items, a `SKILL.md` starter, a subagent starter and a `SOURCES.md` row.
+
+## Using a skill
+
+Copy a skill folder into `%USERPROFILE%\.claude\skills\` (Windows) or symlink it into `~/.claude/skills/` (macOS, Linux, WSL), then describe the job in Claude Code. For the Claude apps, zip the skill folder and upload it as a skill. Details in [`skills/README.md`](skills/README.md#installing-a-skill).
+
+## What stays out of git
+
+- Secrets: `.env` files, keys, tokens, `.claude/settings.local.json` and local MCP configs. Commit an `.env.example` or `*.example.json` with empty values instead.
+- Agent run output: `runs/`, `outputs/`, transcripts and eval results.
+- `node_modules/`, virtualenvs, packaged `.skill` / `.zip` builds, model weights and large media.
+
+See `.gitignore`. [`scripts/check_repo.py`](scripts/check_repo.py) also scans for API keys before you commit.
+
+## How the collection grew
+
+Each survey is listed in full, with commits and licences, in [`SOURCES.md`](SOURCES.md).
+
+| # | Date (2026) | Added |
+|---|---|---|
+| 0 | 13 Dec | Repo set up: folder layout, method, templates and the repo check |
+
+## Licences
+
+**Our own writing** is [MIT](LICENSE) © 2026 Ahmed Albadri:
+
+- This README, every `README.md` and `NOTES.md`, `SOURCES.md`, `CONTRIBUTING.md`, `CLAUDE.md`, everything in `docs/` that is not marked otherwise, and `scripts/`.
+- Our own skills, agents and tools, where their `NOTES.md` says "Our own".
+
+**Copied folders keep their upstream licence.** Each has its own `LICENSE` file, and [`SOURCES.md`](SOURCES.md) lists them all.
+
+| Licence | Copied material |
+|---|---|
+| *(none yet)* | |
+
+Third-party assets fetched by these tools at install or run time (packages, models, data) keep their own licences.

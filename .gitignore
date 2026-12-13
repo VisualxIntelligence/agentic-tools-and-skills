@@ -1,0 +1,71 @@
+# ---- OS / editors ----
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# ---- Secrets (never commit) ----
+# Agent tools live on API keys and tokens. Keep them in the environment or a
+# local .env, and commit only an .env.example with empty values.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+token.json
+*.secret.json
+# Local Claude Code settings hold personal permissions and paths
+.claude/settings.local.json
+# Local MCP client configs often embed tokens; commit a *.example.json instead
+.mcp.local.json
+mcp.local.json
+
+# ---- Agent run output (keep out of git) ----
+runs/
+outputs/
+transcripts/
+.agent-cache/
+*.jsonl.log
+# Eval results; commit the eval definitions, not each run
+evals/results/
+evals/**/results/
+
+# ---- Node ----
+node_modules/
+dist/
+build/
+.cache/
+.turbo/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# ---- Packaged skills (build artefacts; the folder is the source) ----
+*.skill
+*.zip
+
+# ---- Large media and model weights ----
+*.mp4
+*.mov
+*.wav
+*.psd
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.gguf
+# Small images used in docs can be force-added: git add -f path/to/image.png

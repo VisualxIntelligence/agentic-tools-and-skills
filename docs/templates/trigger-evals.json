@@ -1,0 +1,13 @@
+{
+  "skill": "skill-name",
+  "should_trigger": [
+    "Example request that this skill should handle",
+    "The same job in casual words",
+    "The same job with a file attached"
+  ],
+  "should_not_trigger": [
+    "A nearby job another skill handles",
+    "A general question in the same field",
+    "A request that shares a keyword but not the job"
+  ]
+}
