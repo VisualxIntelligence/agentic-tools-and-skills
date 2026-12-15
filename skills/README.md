@@ -32,6 +32,7 @@ Code review, debugging, testing, refactoring, architecture, deployment.
 |---|---|---|---|
 | [`pipecat-pr-skills`](pipecat-pr-skills/NOTES.md) | Pack of 3 for any git repo: regroup a messy branch into logical commits, check comments describe the code not the change, write a PR description for a reviewer coming in cold | git; `gh` for PR descriptions | pipecat-ai/pipecat (BSD-2-Clause) |
 | [`security-audit`](security-audit/NOTES.md) | Defensive security review of code: guidance, diff review in a session or CI, multi-agent full audits with a report, threat-model drafts | A harness with subagents; Node 18+, git | cloudflare/security-audit-skill (MIT) |
+| [`crabbox-skills`](crabbox-skills/NOTES.md) | Pack of 2: run a repo's tests and builds on a separate box (local container, VM or cloud, any OS) with Crabbox, starting with a free local quickstart | `crabbox` CLI, Docker or Podman | openclaw/crabbox (MIT) |
 
 ## Data, documents and files
 
@@ -49,6 +50,8 @@ Multi-step workflows, scheduled jobs, browser and computer use, delegating to su
 |---|---|---|---|
 | [`difyctl`](difyctl/NOTES.md) | Operate a Dify server through difyctl or Dify's MCP tools: find and run operations, and build, test and publish Workflow and Chatflow apps through a spec → plan → build → hand-over flow with human gates | A Dify server; difyctl or the Dify MCP endpoint | langgenius/dify (modified Apache-2.0) |
 | [`browser-use-skills`](browser-use-skills/NOTES.md) | Pack of 5: drive a real browser from Python helpers (local Chrome or cloud), the browser-use library reference, cloud API reference, isolated remote browsers, and 1–5 QA scoring of a site | `browser-use` CLI 1.x; Browser Use Cloud for `qa`, `cloud`, `remote-browser` | browser-use/browser-use (MIT) |
+| [`openclaw-skills`](openclaw-skills/NOTES.md) | Pack of 20 from OpenClaw, each teaching one CLI: MCP from the shell (mcporter), tmux, summarise media, second-model review (oracle), spikes, diagrams, Python and Node debuggers, PDF edits, Whisper, ElevenLabs TTS, Gemini, Google Workspace, mail, Notion, Obsidian, Trello, X, feeds | the CLI each one names | openclaw/openclaw (MIT) |
+| [`peekaboo`](peekaboo/NOTES.md) | See and drive macOS apps: screenshots, Accessibility maps, background clicks and typing pinned to a window; also an MCP server | macOS 15+, `peekaboo` | openclaw/Peekaboo (MIT) |
 
 ## Evals, review and QA
 

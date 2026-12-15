@@ -2,7 +2,7 @@
 
 The repositories surveyed for this collection, what was taken from each, and under which licence. Every copied folder carries its upstream `LICENSE` file and a `NOTES.md` naming the source commit.
 
-Surveys so far: 13 December 2026 (1–2: Scrapling and Dify; 3–43: the 41 other repos named in "The GitHub Repo Offer Vault", summarised in [`docs/guides/open-source-apps-for-agents/`](docs/guides/open-source-apps-for-agents/NOTES.md)).
+Surveys so far: 13 December 2026 (1–2: Scrapling and Dify; 3–43: the 41 other repos named in "The GitHub Repo Offer Vault", summarised in [`docs/guides/open-source-apps-for-agents/`](docs/guides/open-source-apps-for-agents/NOTES.md)); 15 December 2026 (44–52: the OpenClaw ecosystem and MCP).
 
 ## How to add a row
 
@@ -62,3 +62,19 @@ A blank row to copy is in [`docs/templates/SOURCES-row.md`](docs/templates/SOURC
 | — | D4Vinci/Scrapling, langgenius/dify | Also in the vault | | | Already surveyed as #1 and #2 |
 
 Not copied from any repo above: internal dev skills kept in `.claude/skills/` or `.agents/skills/` (they work only on that repo's own code), and contributor-only plugin marketplaces (Pipecat's `pipecat-dev`).
+
+### 15 December 2026: OpenClaw ecosystem and MCP (44–52)
+
+| # | Repository | What it is | Licence | Commit | In this repo |
+|---|---|---|---|---|---|
+| 44 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | Personal AI assistant on your own machine, reached through chat apps; Gateway, memory, schedules, skills, plugins, MCP | MIT (© 2026 OpenClaw Foundation) | `46f53bb` (2026.12.11) | 20 of 52 bundled skills copied: [`skills/openclaw-skills/`](skills/openclaw-skills/NOTES.md); notes: [`starters/openclaw/`](starters/openclaw/NOTES.md) |
+| 45 | [openclaw/clawhub](https://github.com/openclaw/clawhub) | Public registry and CLI for OpenClaw skills, plugins and templates | MIT (© 2026 Peter Steinberger) | `b8f9bd6` | Not copied (a web service); [`docs/guides/openclaw-ecosystem/`](docs/guides/openclaw-ecosystem/NOTES.md) |
+| 46 | [openclaw/openclaw-enterprise](https://github.com/openclaw/openclaw-enterprise) | Kubernetes control plane for agent workloads | MIT (© 2026 OpenAI) | `11a3661` | Not copied (infrastructure, no portable skills); [`docs/guides/openclaw-ecosystem/`](docs/guides/openclaw-ecosystem/NOTES.md) |
+| 47 | [openclaw/clawrouter](https://github.com/openclaw/clawrouter) | API gateway and model router with scoped keys, budgets, retention and metering | MIT (© 2026 openclaw) | `a09c6e1` | Not copied (a service); [`docs/guides/openclaw-ecosystem/`](docs/guides/openclaw-ecosystem/NOTES.md) |
+| 48 | [openclaw/crabbox](https://github.com/openclaw/crabbox) | Local, VM or cloud boxes for agents' tests and builds | MIT (© 2026 openclaw) | `d9744dd` (0.81) | Two skills copied: [`skills/crabbox-skills/`](skills/crabbox-skills/NOTES.md) |
+| 49 | [openclaw/Peekaboo](https://github.com/openclaw/Peekaboo) | macOS screen capture and UI automation, CLI and MCP server | MIT (© 2025 Peter Steinberger) | `6708073` (4.9.12) | Skill copied: [`skills/peekaboo/`](skills/peekaboo/NOTES.md) |
+| 50 | [openclaw/mcporter](https://github.com/openclaw/mcporter) | MCP servers from the shell or TypeScript; CLI and typed-client generator | MIT (© 2026 Peter Steinberger) | `8d15349` (0.18.0) | Notes: [`tools/mcporter/`](tools/mcporter/NOTES.md) |
+| 51 | [VoltAgent/awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills) | Filtered index of about 5,300 ClawHub skills | MIT (© 2026 VoltAgent) | `215bd79` | Links only, nothing to copy; [`docs/guides/openclaw-ecosystem/`](docs/guides/openclaw-ecosystem/NOTES.md) |
+| 52 | [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | The seven MCP reference servers | MIT → Apache-2.0 (transition) | `172e0d5` | Notes: [`tools/mcp-reference-servers/`](tools/mcp-reference-servers/NOTES.md) |
+
+The same list named three sites, not repositories: openclaw.ai (install lines in the starter notes), ollama.com (Ollama set-up in the starter notes) and modelcontextprotocol.io (summarised in the guide). Internal contributor skills in each repo's `.agents/skills/` were not copied.

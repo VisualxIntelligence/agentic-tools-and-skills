@@ -49,8 +49,11 @@ When a skill lands, add a row here under its job with a link to its `NOTES.md`:
 | [`aeo`](skills/aeo/NOTES.md) | **Research.** Measure and improve how answer engines (ChatGPT, AI Overviews, Perplexity, Claude) mention a brand, with honest, labelled numbers |
 | [`pipecat-pr-skills`](skills/pipecat-pr-skills/NOTES.md) | **Code.** Three git/PR skills from Pipecat: squash a messy branch, review comment prose, write PR descriptions |
 | [`security-audit`](skills/security-audit/NOTES.md) | **Code.** Cloudflare's defensive security reviewer: diff reviews in a session or CI, multi-agent full audits, threat models |
+| [`crabbox-skills`](skills/crabbox-skills/NOTES.md) | **Code.** Run tests and builds on a separate box (local container, VM or cloud) with Crabbox; free local quickstart first |
 | [`docling`](skills/docling/NOTES.md) | **Documents.** Convert PDFs (scanned too), Office files, HTML and audio to Markdown or JSON, for reading, extraction and RAG |
 | [`browser-use-skills`](skills/browser-use-skills/NOTES.md) | **Automation.** Five browser-use skills: drive a real browser, library and cloud references, isolated remote browsers, QA scoring |
+| [`openclaw-skills`](skills/openclaw-skills/NOTES.md) | **Automation.** 20 skills from OpenClaw, one per CLI: mcporter, tmux, summarize, oracle, spike, diagrams, Python and Node debuggers, PDFs, Whisper, ElevenLabs, Gemini, Google Workspace, mail, Notion, Obsidian, Trello, X, feeds |
+| [`peekaboo`](skills/peekaboo/NOTES.md) | **Automation.** See and drive macOS apps through screenshots and the Accessibility tree; CLI and MCP server (macOS only) |
 | [`difyctl`](skills/difyctl/NOTES.md) | **Automation.** Build, test and publish Dify Workflow and Chatflow apps and run any Dify operation, through difyctl or Dify's MCP tools, with human approval at each stage |
 
 ## [`agents/`](agents/README.md) — subagents
@@ -68,6 +71,11 @@ Grouped in [`tools/README.md`](tools/README.md) as MCP servers, CLIs and scripts
 - [`activepieces/`](tools/activepieces/NOTES.md): automation platform whose built-in MCP lets Claude build and test flows across 280+ apps.
 - [`changedetection-io/`](tools/changedetection-io/NOTES.md): page-change monitoring with a built-in MCP server, read and write tools split.
 - [`dify/`](tools/dify/NOTES.md): Dify's MCP endpoint and the difyctl CLI for running and building Dify apps, and the licence terms for self-hosting Dify.
+- [`mcp-reference-servers/`](tools/mcp-reference-servers/NOTES.md): the seven official MCP reference servers (Filesystem, Git, Fetch, Memory, Sequential Thinking, Time, Everything); where to find the rest.
+
+**CLIs**
+
+- [`mcporter/`](tools/mcporter/NOTES.md): call any MCP server from the shell or a script, reusing the configs already set up in Claude Code; generate CLIs and typed clients.
 
 ## [`plugins/`](plugins/README.md) — Claude Code plugins
 
@@ -83,7 +91,7 @@ Most install from their own marketplaces, so this repo keeps notes; DeepTutor's 
 
 ## [`starters/`](starters/README.md) — templates to build on
 
-Nothing added yet.
+- [`openclaw/`](starters/openclaw/NOTES.md): notes. The open-source personal assistant that answers in your chat apps, with local models through Ollama; install, security and what "$0" covers.
 
 ## [`prompts/`](prompts/README.md) — prompts and briefs
 
@@ -100,6 +108,7 @@ Nothing added yet.
 **Guides**
 
 - [`guides/open-source-apps-for-agents/`](docs/guides/open-source-apps-for-agents/NOTES.md): 43 open-source apps from the "GitHub Repo Offer Vault": what each is, whether its licence lets you run it for clients, and how an agent connects (MCP, skill, plugin, API).
+- [`guides/openclaw-ecosystem/`](docs/guides/openclaw-ecosystem/NOTES.md): the OpenClaw ecosystem and MCP: a verdict per link, what was copied, what "$0" means, and a checklist before installing ClawHub skills.
 
 **Templates**
 
@@ -124,6 +133,7 @@ Each survey is listed in full, with commits and licences, in [`SOURCES.md`](SOUR
 | # | Date (2026) | Added |
 |---|---|---|
 | 0 | 13 Dec | Repo set up: folder layout, method, templates and the repo check |
+| 3 | 15 Dec | The OpenClaw ecosystem and MCP (12 links): 20 OpenClaw skills, Peekaboo and two Crabbox skills copied; notes for OpenClaw, MCPorter and the MCP reference servers; a guide to the rest, with a ClawHub safety checklist |
 | 2 | 13 Dec | The 41 other repos of "The GitHub Repo Offer Vault": five skills (Cloudflare security audit, browser-use, AEO, Docling, Agent-Reach), five plugin notes, three tool notes and a licence-and-entry-point guide to all 43 |
 | 1 | 13 Dec | Scrapling (official scraping skill and MCP server) and Dify (difyctl skill, MCP endpoint and CLI notes); skill-tree and description rules added to `techniques.md` |
 
@@ -141,7 +151,7 @@ Each survey is listed in full, with commits and licences, in [`SOURCES.md`](SOUR
 | BSD-3-Clause | scrapling-official (© Karim Shoair) |
 | BSD-2-Clause | pipecat-pr-skills (© Daily) |
 | Apache-2.0 | plugins/deeptutor (HKUDS) |
-| MIT | security-audit (© Cloudflare, Inc.), browser-use-skills (© Gregor Zunic), aeo (© Blue Whale Software, LLC), docling (© The Docling Contributors), agent-reach (© Agent Eyes) |
+| MIT | openclaw-skills (© OpenClaw Foundation), peekaboo (© Peter Steinberger), crabbox-skills (© openclaw), security-audit (© Cloudflare, Inc.), browser-use-skills (© Gregor Zunic), aeo (© Blue Whale Software, LLC), docling (© The Docling Contributors), agent-reach (© Agent Eyes) |
 | Modified Apache-2.0 | difyctl (© LangGenius, Inc.; Apache-2.0 plus Dify's multi-tenant and logo conditions, which apply to self-hosting Dify) |
 
 Third-party assets fetched by these tools at install or run time (packages, models, data) keep their own licences.
