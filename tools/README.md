@@ -15,6 +15,7 @@ Servers that give an agent access to an app or service.
 | [`activepieces/`](activepieces/NOTES.md) | Built-in MCP for building and testing automation flows across 280+ apps; pieces also usable as MCP tools | Streamable HTTP at `/mcp/platform` on your instance | OAuth | activepieces/activepieces (MIT core + commercial `ee`) |
 | [`changedetection-io/`](changedetection-io/NOTES.md) | Built-in MCP for page-change monitoring: watches, diffs, history, screenshots, notifications; read and write tools split | Your instance; token per client | Token with per-area permissions | dgtlmoon/changedetection.io (Apache-2.0) |
 | [`dify/`](dify/NOTES.md) | Dify's own MCP endpoint (`dify_find`, `dify_read`, `dify_write`, `dify_destructive`, `dify_skill`) and the difyctl CLI: run Dify workflow and chatflow apps, manage plugins, models and credentials; plus notes on self-hosting Dify | Streamable HTTP at `/openapi/v1/mcp`; difyctl from GitHub releases | Personal access token (`dpat_…`) | langgenius/dify (modified Apache-2.0) |
+| [`mcp-reference-servers/`](mcp-reference-servers/NOTES.md) | The seven official reference servers: Filesystem, Git, Fetch, Memory, Sequential Thinking, Time, Everything; educational, not production | `npx` / `uvx`, stdio | None | modelcontextprotocol/servers (MIT → Apache-2.0) |
 
 ## CLIs and scripts
 
@@ -22,7 +23,7 @@ Command-line tools and scripts an agent runs from the shell.
 
 | Folder | What it does | Stack | Source |
 |---|---|---|---|
-| *(none yet)* | | | |
+| [`mcporter/`](mcporter/NOTES.md) | Call any MCP server from the shell or TypeScript, reusing Claude Code's and other clients' configs; generate a CLI or typed client; record and replay sessions | Node 24+, npm | openclaw/mcporter (MIT) |
 
 ## Evals and testing
 
