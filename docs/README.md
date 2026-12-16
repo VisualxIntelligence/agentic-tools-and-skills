@@ -9,4 +9,5 @@
 | `guides/` | Guides and method write-ups, one folder each with a `NOTES.md`. |
 | [`guides/open-source-apps-for-agents/`](guides/open-source-apps-for-agents/NOTES.md) | 43 open-source apps from "The GitHub Repo Offer Vault": what each is, the licence question for client work, and how an agent connects. Our own writing. |
 | [`guides/openclaw-ecosystem/`](guides/openclaw-ecosystem/NOTES.md) | The OpenClaw ecosystem and MCP from a 12-link list: what each piece is, what was taken, what "$0" means, and how to vet ClawHub skills (373 were flagged as malicious) |
+| [`guides/treg-gateway/`](guides/treg-gateway/NOTES.md) | From the treg repo: 13 call-chaining recipes, packaging one skill for eight agent platforms (MiniMax's no-credential rule), design notes for a credential-injecting proxy, and the rules for listing an API |
 | `research/` | Studies and surveys, one folder each with a `NOTES.md`. *(none yet)* |

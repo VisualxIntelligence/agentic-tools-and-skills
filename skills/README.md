@@ -15,6 +15,7 @@ Web and document research, competitor and market briefs, source checking, summar
 | [`scrapling-official`](scrapling-official/NOTES.md) | Scrape and crawl websites with Scrapling: HTTP with real browser fingerprints, a stealth browser that passes Cloudflare checks, adaptive parsing, concurrent spiders, prompt-injection cleaning, RAG feeding | Python 3.10+, `scrapling[all]`; browsers via `scrapling install` | D4Vinci/Scrapling (BSD-3-Clause) |
 | [`agent-reach`](agent-reach/NOTES.md) | Read-only research across X, Reddit, YouTube transcripts, GitHub, job sites and Chinese platforms through one CLI; never signs in for you | `agent-reach` CLI (install from GitHub, not PyPI) | Panniantong/Agent-Reach (MIT) |
 | [`aeo`](aeo/NOTES.md) | Answer-engine optimisation: measure and improve how ChatGPT, AI Overviews, Perplexity, Claude and others mention a brand, with labelled numbers and rates over many runs | An Elmo instance for measurement (or manual sampling) | elmohq/elmo (MIT) |
+| [`treg-skills`](treg-skills/NOTES.md) | Six skills over the treg pay-per-call gateway: `treg` (search ~4,400 tools by the job, compare providers, call with spend caps), `web-access` (fallback for data your own tools can't reach), `rea-seo` (a competitor's search and AI-answer playbook), `rea-marketing` (holiday campaign teardown), `review-analysis` (reviews across 16 platforms), `jev-memory` (Claude Code memory mod) | treg account and balance; treg MCP or CLI | superdesigndev/treg (Apache-2.0 + Additional Terms) |
 
 ## Writing and content
 

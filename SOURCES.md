@@ -78,3 +78,11 @@ Not copied from any repo above: internal dev skills kept in `.claude/skills/` or
 | 52 | [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | The seven MCP reference servers | MIT → Apache-2.0 (transition) | `172e0d5` | Notes: [`tools/mcp-reference-servers/`](tools/mcp-reference-servers/NOTES.md) |
 
 The same list named three sites, not repositories: openclaw.ai (install lines in the starter notes), ollama.com (Ollama set-up in the starter notes) and modelcontextprotocol.io (summarised in the guide). Internal contributor skills in each repo's `.agents/skills/` were not copied.
+
+### 16 December 2026: treg (53)
+
+| # | Repository | What it is | Licence | Commit | In this repo |
+|---|---|---|---|---|---|
+| 53 | [superdesigndev/treg](https://github.com/superdesigndev/treg) | "OpenRouter for agent tools": one token and MCP server for about 4,400 pay-per-call tools from 150+ providers, keys added server-side; CLI, Claude Code plugin, 13 workflow skills, self-hostable registry | Apache-2.0 + Additional Terms (no hosted, managed or embedded service for third parties without permission), © 2026 Superdesign Dev Pty Ltd | `3e9d080` (skill 0.33.0) | Six skills copied: [`skills/treg-skills/`](skills/treg-skills/NOTES.md); notes: [`tools/treg/`](tools/treg/NOTES.md); guide: [`docs/guides/treg-gateway/`](docs/guides/treg-gateway/NOTES.md). `doomscroll`, `rea-growth`, `make-ugc` and `ai-ugc-video` copied to motion-tools-and-skills instead |
+
+Left out: `lead-signals`, `recruit`, `follower-analysis` and `examples/skills/job-hunt` (they compile personal data about private people), and treg's own contributor skills in `.claude/` and `.agents/`. The site treg.to (catalog, workflows, playbooks, `llms.txt`) was read for the notes.

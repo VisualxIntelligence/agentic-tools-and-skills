@@ -47,6 +47,7 @@ When a skill lands, add a row here under its job with a link to its `NOTES.md`:
 | [`scrapling-official`](skills/scrapling-official/NOTES.md) | **Research.** Scrape and crawl websites with Scrapling: browser-fingerprinted HTTP, a stealth browser for bot-protected pages, adaptive parsing, spiders, and `--ai-targeted` cleaning against prompt injection |
 | [`agent-reach`](skills/agent-reach/NOTES.md) | **Research.** Read-only access to X, Reddit, YouTube transcripts, GitHub, job sites and Chinese platforms through one CLI |
 | [`aeo`](skills/aeo/NOTES.md) | **Research.** Measure and improve how answer engines (ChatGPT, AI Overviews, Perplexity, Claude) mention a brand, with honest, labelled numbers |
+| [`treg-skills`](skills/treg-skills/NOTES.md) | **Research.** Six skills over the treg pay-per-call gateway: the gateway itself, a web-data fallback, competitor SEO and holiday-marketing teardowns, review analysis across 16 platforms, and a Claude Code memory mod |
 | [`pipecat-pr-skills`](skills/pipecat-pr-skills/NOTES.md) | **Code.** Three git/PR skills from Pipecat: squash a messy branch, review comment prose, write PR descriptions |
 | [`security-audit`](skills/security-audit/NOTES.md) | **Code.** Cloudflare's defensive security reviewer: diff reviews in a session or CI, multi-agent full audits, threat models |
 | [`crabbox-skills`](skills/crabbox-skills/NOTES.md) | **Code.** Run tests and builds on a separate box (local container, VM or cloud) with Crabbox; free local quickstart first |
@@ -72,6 +73,7 @@ Grouped in [`tools/README.md`](tools/README.md) as MCP servers, CLIs and scripts
 - [`changedetection-io/`](tools/changedetection-io/NOTES.md): page-change monitoring with a built-in MCP server, read and write tools split.
 - [`dify/`](tools/dify/NOTES.md): Dify's MCP endpoint and the difyctl CLI for running and building Dify apps, and the licence terms for self-hosting Dify.
 - [`mcp-reference-servers/`](tools/mcp-reference-servers/NOTES.md): the seven official MCP reference servers (Filesystem, Git, Fetch, Memory, Sequential Thinking, Time, Everything); where to find the rest.
+- [`treg/`](tools/treg/NOTES.md): one token and MCP server for about 4,400 pay-per-call tools from 150+ providers, with keys added on treg's server; also a CLI, a Claude Code plugin and a self-hostable team key vault.
 
 **CLIs**
 
@@ -109,6 +111,7 @@ Nothing added yet.
 
 - [`guides/open-source-apps-for-agents/`](docs/guides/open-source-apps-for-agents/NOTES.md): 43 open-source apps from the "GitHub Repo Offer Vault": what each is, whether its licence lets you run it for clients, and how an agent connects (MCP, skill, plugin, API).
 - [`guides/openclaw-ecosystem/`](docs/guides/openclaw-ecosystem/NOTES.md): the OpenClaw ecosystem and MCP: a verdict per link, what was copied, what "$0" means, and a checklist before installing ClawHub skills.
+- [`guides/treg-gateway/`](docs/guides/treg-gateway/NOTES.md): treg's call-chaining recipes, how it packages one skill for eight agent platforms, its design notes for a credential-injecting tool proxy, and its rules for listing an API.
 
 **Templates**
 
@@ -133,6 +136,7 @@ Each survey is listed in full, with commits and licences, in [`SOURCES.md`](SOUR
 | # | Date (2026) | Added |
 |---|---|---|
 | 0 | 13 Dec | Repo set up: folder layout, method, templates and the repo check |
+| 4 | 16 Dec | treg (superdesigndev/treg), the pay-per-call gateway for agent tools: six skills copied (gateway, web-access, rea-seo, rea-marketing, review-analysis, jev-memory), notes for the gateway, and a guide to its recipes, plugin packaging and design notes; its video and content skills went to motion-tools-and-skills |
 | 3 | 15 Dec | The OpenClaw ecosystem and MCP (12 links): 20 OpenClaw skills, Peekaboo and two Crabbox skills copied; notes for OpenClaw, MCPorter and the MCP reference servers; a guide to the rest, with a ClawHub safety checklist |
 | 2 | 13 Dec | The 41 other repos of "The GitHub Repo Offer Vault": five skills (Cloudflare security audit, browser-use, AEO, Docling, Agent-Reach), five plugin notes, three tool notes and a licence-and-entry-point guide to all 43 |
 | 1 | 13 Dec | Scrapling (official scraping skill and MCP server) and Dify (difyctl skill, MCP endpoint and CLI notes); skill-tree and description rules added to `techniques.md` |
@@ -152,6 +156,7 @@ Each survey is listed in full, with commits and licences, in [`SOURCES.md`](SOUR
 | BSD-2-Clause | pipecat-pr-skills (© Daily) |
 | Apache-2.0 | plugins/deeptutor (HKUDS) |
 | MIT | openclaw-skills (© OpenClaw Foundation), peekaboo (© Peter Steinberger), crabbox-skills (© openclaw), security-audit (© Cloudflare, Inc.), browser-use-skills (© Gregor Zunic), aeo (© Blue Whale Software, LLC), docling (© The Docling Contributors), agent-reach (© Agent Eyes) |
+| Apache-2.0 + Additional Terms | treg-skills (© Superdesign Dev Pty Ltd; no hosted, managed or embedded service for third parties without permission) |
 | Modified Apache-2.0 | difyctl (© LangGenius, Inc.; Apache-2.0 plus Dify's multi-tenant and logo conditions, which apply to self-hosting Dify) |
 
 Third-party assets fetched by these tools at install or run time (packages, models, data) keep their own licences.
