@@ -86,3 +86,18 @@ The same list named three sites, not repositories: openclaw.ai (install lines in
 | 53 | [superdesigndev/treg](https://github.com/superdesigndev/treg) | "OpenRouter for agent tools": one token and MCP server for about 4,400 pay-per-call tools from 150+ providers, keys added server-side; CLI, Claude Code plugin, 13 workflow skills, self-hostable registry | Apache-2.0 + Additional Terms (no hosted, managed or embedded service for third parties without permission), © 2026 Superdesign Dev Pty Ltd | `3e9d080` (skill 0.33.0) | Six skills copied: [`skills/treg-skills/`](skills/treg-skills/NOTES.md); notes: [`tools/treg/`](tools/treg/NOTES.md); guide: [`docs/guides/treg-gateway/`](docs/guides/treg-gateway/NOTES.md). `doomscroll`, `rea-growth`, `make-ugc` and `ai-ugc-video` copied to motion-tools-and-skills instead |
 
 Left out: `lead-signals`, `recruit`, `follower-analysis` and `examples/skills/job-hunt` (they compile personal data about private people), and treg's own contributor skills in `.claude/` and `.agents/`. The site treg.to (catalog, workflows, playbooks, `llms.txt`) was read for the notes.
+
+### 18 December 2026: claude-code-skill-factory (54)
+
+| # | Repository | What it is | Licence | Commit | In this repo |
+|---|---|---|---|---|---|
+| 54 | [alirezarezvani/claude-code-skill-factory](https://github.com/alirezarezvani/claude-code-skill-factory) | Generators for skills, agents, prompts, hooks and slash commands, with 14 generated skills, 5 guide agents and 17 commands | MIT (© 2025 Reza Rezvani) | `ba18b31` (12 Nov 2025) | One skill copied: [`skills/prompt-factory/`](skills/prompt-factory/NOTES.md) |
+
+Reviewed, not copied:
+
+- **`hook-factory`.** Its templates and generator write hooks that Claude Code does not run as intended: `matcher` as an object (`{"tool_names": [...]}`) where Claude Code expects a string pattern (`"Write|Edit"`), the file path read from `$CLAUDE_TOOL_FILE_PATH` where Claude Code sends the tool input as JSON on stdin, and a `PrePush` event that does not exist (checked against the Claude Code hooks reference, 18 December 2026). Its validator's checks (destructive commands, secrets in commands, tool detection, silent failure, timeouts) are a sound list for reviewing any hook.
+- **`agent-factory`, `slash-command-factory`, `claude-md-enhancer`, the five guide agents and the commands.** They overlap with the account's `skill-creator` and with Claude Code's own `/agents` and plugin tooling, and slash commands are now written as skills.
+- **`codex-cli-bridge`.** CLAUDE.md → AGENTS.md sync; this repo already keeps both files by hand.
+- **Out of scope:** `aws-solution-architect`, `ms365-tenant-manager`, `app-store-optimization`, `scrum-master-agent`, `tdd-guide`, `tech-stack-evaluator`, `social-media-analyzer` (70 lines of generic metrics) and `content-trend-researcher` (its "analysis" of Google Trends, Reddit, LinkedIn and others is simulated, not fetched; use [`treg-skills`](skills/treg-skills/NOTES.md) or [`agent-reach`](skills/agent-reach/NOTES.md) for live data).
+
+The same list's other links were motion material and went to [motion-tools-and-skills](https://github.com/VisualxIntelligence/motion-tools-and-skills) (its rows 204–209): Teardown, SeeCode and Factory copied, tinycharts reference only (PolyForm Noncommercial), Anatomy rechecked. SeeCode's `scan` command also maps a codebase's modules and imports into a diagram; it is listed in [`docs/choosing-a-skill.md`](docs/choosing-a-skill.md).

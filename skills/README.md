@@ -23,7 +23,7 @@ Drafting in a house voice, editing, LinkedIn and social posts, articles, scripts
 
 | Skill | Does | Needs | Source |
 |---|---|---|---|
-| *(none yet)* | | | |
+| [`prompt-factory`](prompt-factory/NOTES.md) | Writes one long, reusable prompt for a role and task (69 role presets in 15 domains; XML, Claude, ChatGPT or Gemini format) after 5–7 questions, with a quality check and token count; for Projects, GPTs, Gems and agent system prompts. Presets date from Nov 2025 | Nothing; Python 3.8+ for the optional scripts | alirezarezvani/claude-code-skill-factory (MIT) |
 
 ## Code and engineering
 

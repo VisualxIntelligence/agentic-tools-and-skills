@@ -56,6 +56,7 @@ When a skill lands, add a row here under its job with a link to its `NOTES.md`:
 | [`openclaw-skills`](skills/openclaw-skills/NOTES.md) | **Automation.** 20 skills from OpenClaw, one per CLI: mcporter, tmux, summarize, oracle, spike, diagrams, Python and Node debuggers, PDFs, Whisper, ElevenLabs, Gemini, Google Workspace, mail, Notion, Obsidian, Trello, X, feeds |
 | [`peekaboo`](skills/peekaboo/NOTES.md) | **Automation.** See and drive macOS apps through screenshots and the Accessibility tree; CLI and MCP server (macOS only) |
 | [`difyctl`](skills/difyctl/NOTES.md) | **Automation.** Build, test and publish Dify Workflow and Chatflow apps and run any Dify operation, through difyctl or Dify's MCP tools, with human approval at each stage |
+| [`prompt-factory`](skills/prompt-factory/NOTES.md) | **Writing.** Long, reusable role prompts for Projects, GPTs, Gems and agents: 69 presets, four output formats, a quality check; asks 5–7 questions first |
 
 ## [`agents/`](agents/README.md) — subagents
 
@@ -136,6 +137,7 @@ Each survey is listed in full, with commits and licences, in [`SOURCES.md`](SOUR
 | # | Date (2026) | Added |
 |---|---|---|
 | 0 | 13 Dec | Repo set up: folder layout, method, templates and the repo check |
+| 5 | 18 Dec | From a six-link list shared with motion-tools-and-skills: prompt-factory copied from claude-code-skill-factory; its hook factory reviewed and not copied (it writes hooks in a format Claude Code does not read). Teardown, SeeCode and Factory went to the motion repo |
 | 4 | 16 Dec | treg (superdesigndev/treg), the pay-per-call gateway for agent tools: six skills copied (gateway, web-access, rea-seo, rea-marketing, review-analysis, jev-memory), notes for the gateway, and a guide to its recipes, plugin packaging and design notes; its video and content skills went to motion-tools-and-skills |
 | 3 | 15 Dec | The OpenClaw ecosystem and MCP (12 links): 20 OpenClaw skills, Peekaboo and two Crabbox skills copied; notes for OpenClaw, MCPorter and the MCP reference servers; a guide to the rest, with a ClawHub safety checklist |
 | 2 | 13 Dec | The 41 other repos of "The GitHub Repo Offer Vault": five skills (Cloudflare security audit, browser-use, AEO, Docling, Agent-Reach), five plugin notes, three tool notes and a licence-and-entry-point guide to all 43 |
@@ -155,7 +157,7 @@ Each survey is listed in full, with commits and licences, in [`SOURCES.md`](SOUR
 | BSD-3-Clause | scrapling-official (© Karim Shoair) |
 | BSD-2-Clause | pipecat-pr-skills (© Daily) |
 | Apache-2.0 | plugins/deeptutor (HKUDS) |
-| MIT | openclaw-skills (© OpenClaw Foundation), peekaboo (© Peter Steinberger), crabbox-skills (© openclaw), security-audit (© Cloudflare, Inc.), browser-use-skills (© Gregor Zunic), aeo (© Blue Whale Software, LLC), docling (© The Docling Contributors), agent-reach (© Agent Eyes) |
+| MIT | openclaw-skills (© OpenClaw Foundation), peekaboo (© Peter Steinberger), crabbox-skills (© openclaw), security-audit (© Cloudflare, Inc.), browser-use-skills (© Gregor Zunic), aeo (© Blue Whale Software, LLC), docling (© The Docling Contributors), agent-reach (© Agent Eyes), prompt-factory (© Reza Rezvani) |
 | Apache-2.0 + Additional Terms | treg-skills (© Superdesign Dev Pty Ltd; no hosted, managed or embedded service for third parties without permission) |
 | Modified Apache-2.0 | difyctl (© LangGenius, Inc.; Apache-2.0 plus Dify's multi-tenant and logo conditions, which apply to self-hosting Dify) |
 
