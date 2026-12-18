@@ -21,6 +21,7 @@ Update it whenever a skill is added that overlaps with one already here. Also ch
 | **Drive a native desktop app** (no API, no connector) | the Claude desktop app's computer use (Windows and macOS) | macOS, from Claude Code or another agent, or in the background without taking focus → [`peekaboo`](../skills/peekaboo/NOTES.md) |
 | **Run tests or builds away from your machine** | [`crabbox-skills/crabbox-quickstart`](../skills/crabbox-skills/NOTES.md) (local container, free) | a cloud box or another OS → [`crabbox-skills/crabbox`](../skills/crabbox-skills/NOTES.md) |
 | **Use an app from the shell** (Gmail, Notion, Trello, X, mail) | the app's MCP connector, if the account has one | no connector, or a script with no agent in the loop → the matching CLI skill in [`openclaw-skills`](../skills/openclaw-skills/NOTES.md), or call the MCP server directly with [`tools/mcporter`](../tools/mcporter/NOTES.md) |
+| **Diagram a system or codebase** (architecture, sequence, dependency graph, DB schema), as HTML, SVG, PNG or MP4 | `seecode` in [motion-tools-and-skills](https://github.com/VisualxIntelligence/motion-tools-and-skills/tree/main/skills/seecode) (`scan <dir>` maps modules and imports with file:line evidence) | a quick static diagram in a reply → the Claude app's inline visuals; Excalidraw or SVG source → [`openclaw-skills/diagram-maker`](../skills/openclaw-skills/NOTES.md) |
 
 ## Starter set
 
