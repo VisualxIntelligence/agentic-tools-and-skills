@@ -16,6 +16,7 @@ Servers that give an agent access to an app or service.
 | [`changedetection-io/`](changedetection-io/NOTES.md) | Built-in MCP for page-change monitoring: watches, diffs, history, screenshots, notifications; read and write tools split | Your instance; token per client | Token with per-area permissions | dgtlmoon/changedetection.io (Apache-2.0) |
 | [`dify/`](dify/NOTES.md) | Dify's own MCP endpoint (`dify_find`, `dify_read`, `dify_write`, `dify_destructive`, `dify_skill`) and the difyctl CLI: run Dify workflow and chatflow apps, manage plugins, models and credentials; plus notes on self-hosting Dify | Streamable HTTP at `/openapi/v1/mcp`; difyctl from GitHub releases | Personal access token (`dpat_…`) | langgenius/dify (modified Apache-2.0) |
 | [`mcp-reference-servers/`](mcp-reference-servers/NOTES.md) | The seven official reference servers: Filesystem, Git, Fetch, Memory, Sequential Thinking, Time, Everything; educational, not production | `npx` / `uvx`, stdio | None | modelcontextprotocol/servers (MIT → Apache-2.0) |
+| [`treg/`](treg/NOTES.md) | Gateway to about 4,400 pay-per-call tools from 150+ providers (SEO, social, enrichment, ads, web data, reviews, media models); compares providers on price and success rate; spend caps; the team's own keys and OAuth connections served without exposing them; self-hostable | Remote MCP `https://treg.to/mcp/` (claude.ai connector `/mcp/v2/`), `treg` CLI, Claude Code plugin | treg token (`trg_live_…`); provider keys stay server-side | superdesigndev/treg (notes only) |
 
 ## CLIs and scripts
 

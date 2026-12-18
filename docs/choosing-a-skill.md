@@ -8,13 +8,15 @@ Update it whenever a skill is added that overlaps with one already here. Also ch
 
 | Job | Default | Use instead when… |
 |---|---|---|
-| **Scrape, crawl or extract data from a website** | [`scrapling-official`](../skills/scrapling-official/NOTES.md) | you are signed in to the site as yourself and need to click through it → a browser tool (Claude in Chrome, the built-in browser); the site has an API or export → use that |
+| **Scrape, crawl or extract data from a website** | [`scrapling-official`](../skills/scrapling-official/NOTES.md) | you are signed in to the site as yourself and need to click through it → a browser tool (Claude in Chrome, the built-in browser); the site has an API or export → use that; the page blocks every free route, or you need structured data from a platform you have no tool for → [`treg-skills/web-access`](../skills/treg-skills/NOTES.md) (paid per call) |
 | **Read X, Reddit, YouTube transcripts or Chinese platforms** | [`agent-reach`](../skills/agent-reach/NOTES.md) | public pages a plain fetch can read → your own fetch tool |
 | **Drive a browser from Claude Code** (forms, testing, JavaScript pages) | [`browser-use-skills/browser-use`](../skills/browser-use-skills/NOTES.md) | you are in the Claude desktop app or Chrome → their built-in browsers; bulk extraction → `scrapling-official` |
 | **QA-score a website or app** | [`browser-use-skills/qa`](../skills/browser-use-skills/NOTES.md) (Browser Use Cloud) | design critique rather than function → the [Impeccable](../plugins/impeccable/NOTES.md) plugin or the account's `design-audit` |
 | **Security review of code** | [`security-audit`](../skills/security-audit/NOTES.md) | the account's `security-review` covers web-app checklists; use `security-audit` for audits and diff reviews with evidence |
 | **Read or convert documents** (scanned PDFs, Office files, batches) | [`docling`](../skills/docling/NOTES.md) | a single ordinary PDF → the Claude app's own reading or the `pdf-reading` skill |
-| **Visibility in AI answers (AEO/GEO)** | [`aeo`](../skills/aeo/NOTES.md) | classic keyword SEO → the [OpenSEO](../plugins/openseo/NOTES.md) plugin, whose two `ai-*` skills overlap with `aeo` |
+| **Visibility in AI answers (AEO/GEO)** | [`aeo`](../skills/aeo/NOTES.md) | classic keyword SEO → the [OpenSEO](../plugins/openseo/NOTES.md) plugin, whose two `ai-*` skills overlap with `aeo`; reading how a competitor wins search and AI answers, as a one-off report → [`treg-skills/rea-seo`](../skills/treg-skills/NOTES.md) (paid per call) |
+| **Live data or a generative model you have no tool for** (keyword volume, backlinks, a TikTok profile, ad libraries, a work email), paid per call | [`treg-skills/treg`](../skills/treg-skills/NOTES.md) with the [treg gateway](../tools/treg/NOTES.md) | your own connector or a free tool already does it → that; X, Reddit or YouTube reading only → `agent-reach` (free) |
+| **Customer reviews across app stores and review sites** | [`treg-skills/review-analysis`](../skills/treg-skills/NOTES.md) | — |
 | **Build or run Dify workflow and chatflow apps** | [`difyctl`](../skills/difyctl/NOTES.md) | — |
 | **Drive a native desktop app** (no API, no connector) | the Claude desktop app's computer use (Windows and macOS) | macOS, from Claude Code or another agent, or in the background without taking focus → [`peekaboo`](../skills/peekaboo/NOTES.md) |
 | **Run tests or builds away from your machine** | [`crabbox-skills/crabbox-quickstart`](../skills/crabbox-skills/NOTES.md) (local container, free) | a cloud box or another OS → [`crabbox-skills/crabbox`](../skills/crabbox-skills/NOTES.md) |
@@ -33,4 +35,5 @@ The skills worth keeping installed in `~/.claude/skills/` at all times. Keep it 
 Skills that share a topic but not a trigger, so both can be installed.
 
 - **`scrapling-official` with the [`scrapling-mcp`](../tools/scrapling-mcp/NOTES.md) server.** The skill carries the MCP guide in `references/mcp-server.md`, so the two work together.
+- **`treg-skills/treg` with the [treg MCP server or CLI](../tools/treg/NOTES.md).** The skill is the manual for the gateway; install both. `web-access` and `scrapling-official` can sit together because `web-access` tells the agent to try its own tools first.
 - **`difyctl` with the [Dify MCP endpoint](../tools/dify/NOTES.md).** The skill is written for both; with both present it prefers difyctl.
