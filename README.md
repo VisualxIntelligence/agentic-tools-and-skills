@@ -75,6 +75,7 @@ Grouped in [`tools/README.md`](tools/README.md) as MCP servers, CLIs and scripts
 - [`dify/`](tools/dify/NOTES.md): Dify's MCP endpoint and the difyctl CLI for running and building Dify apps, and the licence terms for self-hosting Dify.
 - [`mcp-reference-servers/`](tools/mcp-reference-servers/NOTES.md): the seven official MCP reference servers (Filesystem, Git, Fetch, Memory, Sequential Thinking, Time, Everything); where to find the rest.
 - [`treg/`](tools/treg/NOTES.md): one token and MCP server for about 4,400 pay-per-call tools from 150+ providers, with keys added on treg's server; also a CLI, a Claude Code plugin and a self-hostable team key vault.
+- [`freefall/`](tools/freefall/NOTES.md): a voice and screen agent for the Mac with any model, and an MCP server that lets Claude Code see the screen and click through its safety gate; Windows in preview.
 
 **CLIs**
 
@@ -137,6 +138,7 @@ Each survey is listed in full, with commits and licences, in [`SOURCES.md`](SOUR
 | # | Date (2026) | Added |
 |---|---|---|
 | 0 | 13 Dec | Repo set up: folder layout, method, templates and the repo check |
+| 6 | 20 Dec | Freefall (voice and screen agent with an MCP server) as notes; the same list's Bob (headless 3D modeller) went to motion-tools-and-skills |
 | 5 | 18 Dec | From a six-link list shared with motion-tools-and-skills: prompt-factory copied from claude-code-skill-factory; its hook factory reviewed and not copied (it writes hooks in a format Claude Code does not read). Teardown, SeeCode and Factory went to the motion repo |
 | 4 | 16 Dec | treg (superdesigndev/treg), the pay-per-call gateway for agent tools: six skills copied (gateway, web-access, rea-seo, rea-marketing, review-analysis, jev-memory), notes for the gateway, and a guide to its recipes, plugin packaging and design notes; its video and content skills went to motion-tools-and-skills |
 | 3 | 15 Dec | The OpenClaw ecosystem and MCP (12 links): 20 OpenClaw skills, Peekaboo and two Crabbox skills copied; notes for OpenClaw, MCPorter and the MCP reference servers; a guide to the rest, with a ClawHub safety checklist |

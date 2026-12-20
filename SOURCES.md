@@ -101,3 +101,10 @@ Reviewed, not copied:
 - **Out of scope:** `aws-solution-architect`, `ms365-tenant-manager`, `app-store-optimization`, `scrum-master-agent`, `tdd-guide`, `tech-stack-evaluator`, `social-media-analyzer` (70 lines of generic metrics) and `content-trend-researcher` (its "analysis" of Google Trends, Reddit, LinkedIn and others is simulated, not fetched; use [`treg-skills`](skills/treg-skills/NOTES.md) or [`agent-reach`](skills/agent-reach/NOTES.md) for live data).
 
 The same list's other links were motion material and went to [motion-tools-and-skills](https://github.com/VisualxIntelligence/motion-tools-and-skills) (its rows 204–209): Teardown, SeeCode and Factory copied, tinycharts reference only (PolyForm Noncommercial), Anatomy rechecked. SeeCode's `scan` command also maps a codebase's modules and imports into a diagram; it is listed in [`docs/choosing-a-skill.md`](docs/choosing-a-skill.md).
+
+### 20 December 2026: Freefall and Bob (55–56)
+
+| # | Repository | What it is | Licence | Commit | In this repo |
+|---|---|---|---|---|---|
+| 55 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | A voice and screen agent: streamed one-command-per-line plans from any model, a fast decision model, a safety gate; Mac app, Windows and Linux terminal clients in preview; MCP server | MIT (© Freefall contributors) | `67d3757` (0.3.0) | Notes only: [`tools/freefall/`](tools/freefall/NOTES.md) |
+| 56 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | A headless 3D modeller and path tracer for agents, with an MCP server | MIT (© Andrew) | `bce683c` | Motion material: copied to [motion-tools-and-skills](https://github.com/VisualxIntelligence/motion-tools-and-skills) `tools/bob/` (its row 210) |
