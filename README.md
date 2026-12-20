@@ -50,6 +50,7 @@ When a skill lands, add a row here under its job with a link to its `NOTES.md`:
 | [`treg-skills`](skills/treg-skills/NOTES.md) | **Research.** Six skills over the treg pay-per-call gateway: the gateway itself, a web-data fallback, competitor SEO and holiday-marketing teardowns, review analysis across 16 platforms, and a Claude Code memory mod |
 | [`pipecat-pr-skills`](skills/pipecat-pr-skills/NOTES.md) | **Code.** Three git/PR skills from Pipecat: squash a messy branch, review comment prose, write PR descriptions |
 | [`security-audit`](skills/security-audit/NOTES.md) | **Code.** Cloudflare's defensive security reviewer: diff reviews in a session or CI, multi-agent full audits, threat models |
+| [`rattle-skills`](skills/rattle-skills/NOTES.md) | **Code.** Two skills from Anthropic's Rattle (research preview): write and prove Rattle programs, whose contracts are proved down to the x86 executable, and AnTT proofs |
 | [`crabbox-skills`](skills/crabbox-skills/NOTES.md) | **Code.** Run tests and builds on a separate box (local container, VM or cloud) with Crabbox; free local quickstart first |
 | [`docling`](skills/docling/NOTES.md) | **Documents.** Convert PDFs (scanned too), Office files, HTML and audio to Markdown or JSON, for reading, extraction and RAG |
 | [`browser-use-skills`](skills/browser-use-skills/NOTES.md) | **Automation.** Five browser-use skills: drive a real browser, library and cloud references, isolated remote browsers, QA scoring |
@@ -138,6 +139,7 @@ Each survey is listed in full, with commits and licences, in [`SOURCES.md`](SOUR
 | # | Date (2026) | Added |
 |---|---|---|
 | 0 | 13 Dec | Repo set up: folder layout, method, templates and the repo check |
+| 7 | 20 Dec | Rattle (anthropics/rattle), Anthropic's verified Rust-like language: its two skills (`rattle`, `antt`) copied as a pack |
 | 6 | 20 Dec | Freefall (voice and screen agent with an MCP server) as notes; the same list's Bob (headless 3D modeller) went to motion-tools-and-skills |
 | 5 | 18 Dec | From a six-link list shared with motion-tools-and-skills: prompt-factory copied from claude-code-skill-factory; its hook factory reviewed and not copied (it writes hooks in a format Claude Code does not read). Teardown, SeeCode and Factory went to the motion repo |
 | 4 | 16 Dec | treg (superdesigndev/treg), the pay-per-call gateway for agent tools: six skills copied (gateway, web-access, rea-seo, rea-marketing, review-analysis, jev-memory), notes for the gateway, and a guide to its recipes, plugin packaging and design notes; its video and content skills went to motion-tools-and-skills |
@@ -158,7 +160,7 @@ Each survey is listed in full, with commits and licences, in [`SOURCES.md`](SOUR
 |---|---|
 | BSD-3-Clause | scrapling-official (© Karim Shoair) |
 | BSD-2-Clause | pipecat-pr-skills (© Daily) |
-| Apache-2.0 | plugins/deeptutor (HKUDS) |
+| Apache-2.0 | plugins/deeptutor (HKUDS), rattle-skills (© 2026 Anthropic PBC) |
 | MIT | openclaw-skills (© OpenClaw Foundation), peekaboo (© Peter Steinberger), crabbox-skills (© openclaw), security-audit (© Cloudflare, Inc.), browser-use-skills (© Gregor Zunic), aeo (© Blue Whale Software, LLC), docling (© The Docling Contributors), agent-reach (© Agent Eyes), prompt-factory (© Reza Rezvani) |
 | Apache-2.0 + Additional Terms | treg-skills (© Superdesign Dev Pty Ltd; no hosted, managed or embedded service for third parties without permission) |
 | Modified Apache-2.0 | difyctl (© LangGenius, Inc.; Apache-2.0 plus Dify's multi-tenant and logo conditions, which apply to self-hosting Dify) |

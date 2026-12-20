@@ -108,3 +108,11 @@ The same list's other links were motion material and went to [motion-tools-and-s
 |---|---|---|---|---|---|
 | 55 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | A voice and screen agent: streamed one-command-per-line plans from any model, a fast decision model, a safety gate; Mac app, Windows and Linux terminal clients in preview; MCP server | MIT (© Freefall contributors) | `67d3757` (0.3.0) | Notes only: [`tools/freefall/`](tools/freefall/NOTES.md) |
 | 56 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | A headless 3D modeller and path tracer for agents, with an MCP server | MIT (© Andrew) | `bce683c` | Motion material: copied to [motion-tools-and-skills](https://github.com/VisualxIntelligence/motion-tools-and-skills) `tools/bob/` (its row 210) |
+
+### 20 December 2026: Rattle (57)
+
+| # | Repository | What it is | Licence | Commit | In this repo |
+|---|---|---|---|---|---|
+| 57 | [anthropics/rattle](https://github.com/anthropics/rattle) | Anthropic's research-preview, Rust-like, dependently typed language: function contracts proved in AnTT and carried down to the x86-64 executable by verified backends; also AnTT (proof checker), a formal x86 and Linux model, and demos (verified zlib, ray tracer, expression compiler). Not maintained, not security audited | Apache-2.0 (© 2026 Anthropic PBC) | `3237c14` (17 Dec 2026) | Two skills copied: [`skills/rattle-skills/`](skills/rattle-skills/NOTES.md) |
+
+Left out: the language, compiler, AnTT, the x86 model and the examples (the skills point into a clone of the repository instead).
