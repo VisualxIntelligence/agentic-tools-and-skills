@@ -116,3 +116,12 @@ The same list's other links were motion material and went to [motion-tools-and-s
 | 57 | [anthropics/rattle](https://github.com/anthropics/rattle) | Anthropic's research-preview, Rust-like, dependently typed language: function contracts proved in AnTT and carried down to the x86-64 executable by verified backends; also AnTT (proof checker), a formal x86 and Linux model, and demos (verified zlib, ray tracer, expression compiler). Not maintained, not security audited | Apache-2.0 (© 2026 Anthropic PBC) | `3237c14` (17 Dec 2026) | Two skills copied: [`skills/rattle-skills/`](skills/rattle-skills/NOTES.md) |
 
 Left out: the language, compiler, AnTT, the x86 model and the examples (the skills point into a clone of the repository instead).
+
+### 22 December 2026: Playwright and Anthropic's skills (58–59)
+
+From a 20-repo "3D motion studio" list. The other eighteen are motion, 3D or web animation projects and are recorded in [motion-tools-and-skills](https://github.com/VisualxIntelligence/motion-tools-and-skills) (its rows 212–219).
+
+| # | Repository | What it is | Licence | Commit | In this repo |
+|---|---|---|---|---|---|
+| 58 | [microsoft/playwright](https://github.com/microsoft/playwright) | Browser automation and testing; since 2026 also a command line and three skills for coding agents | Apache-2.0 (© Microsoft Corporation) | `3e38e4b`; npm `@playwright/cli` 0.1.27 | Notes only: [`tools/playwright-cli/`](tools/playwright-cli/NOTES.md) |
+| 59 | [anthropics/skills](https://github.com/anthropics/skills) | Anthropic's public skills: documents, design, `mcp-builder`, `skill-creator`, `webapp-testing` and others (19) | Apache-2.0 per skill folder; no licence file at the root | `c82f95b` (4 December 2026) | Reference only: [`docs/reference-only.md`](docs/reference-only.md#2-anthropics-public-skills--already-installed-or-covered) |

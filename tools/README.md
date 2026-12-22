@@ -26,6 +26,7 @@ Command-line tools and scripts an agent runs from the shell.
 | Folder | What it does | Stack | Source |
 |---|---|---|---|
 | [`mcporter/`](mcporter/NOTES.md) | Call any MCP server from the shell or TypeScript, reusing Claude Code's and other clients' configs; generate a CLI or typed client; record and replay sessions | Node 24+, npm | openclaw/mcporter (MIT) |
+| [`playwright-cli/`](playwright-cli/NOTES.md) | Drive and test a browser in short commands: click through your own pages, fake network answers, collect a person's notes on the live page, record walkthrough videos with a cursor and chapters | npm `@playwright/cli` | microsoft/playwright (Apache-2.0; notes only) |
 
 ## Evals and testing
 

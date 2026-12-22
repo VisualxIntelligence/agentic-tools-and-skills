@@ -81,6 +81,7 @@ Grouped in [`tools/README.md`](tools/README.md) as MCP servers, CLIs and scripts
 **CLIs**
 
 - [`mcporter/`](tools/mcporter/NOTES.md): call any MCP server from the shell or a script, reusing the configs already set up in Claude Code; generate CLIs and typed clients.
+- [`playwright-cli/`](tools/playwright-cli/NOTES.md): test and record web pages from the shell, with small page snapshots made for agents, network faking and walkthrough video.
 
 ## [`plugins/`](plugins/README.md) — Claude Code plugins
 
@@ -139,6 +140,7 @@ Each survey is listed in full, with commits and licences, in [`SOURCES.md`](SOUR
 | # | Date (2026) | Added |
 |---|---|---|
 | 0 | 13 Dec | Repo set up: folder layout, method, templates and the repo check |
+| 8 | 22 Dec | Playwright CLI (Microsoft) as notes, and Anthropic's public skills repo reviewed, from a 20-repo "3D motion studio" list; the rest went to motion-tools-and-skills |
 | 7 | 20 Dec | Rattle (anthropics/rattle), Anthropic's verified Rust-like language: its two skills (`rattle`, `antt`) copied as a pack |
 | 6 | 20 Dec | Freefall (voice and screen agent with an MCP server) as notes; the same list's Bob (headless 3D modeller) went to motion-tools-and-skills |
 | 5 | 18 Dec | From a six-link list shared with motion-tools-and-skills: prompt-factory copied from claude-code-skill-factory; its hook factory reviewed and not copied (it writes hooks in a format Claude Code does not read). Teardown, SeeCode and Factory went to the motion repo |
