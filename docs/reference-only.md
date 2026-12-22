@@ -30,3 +30,12 @@ To unlock any item, open an issue on the upstream repo asking the author to add 
 | The "free repo model" (repo → outcome → buyer → proof → price) | "The Core Idea" section | A framing for pitching an outcome instead of a tool |
 
 The page recommends a lead-search service (treg) and links to a paid community; neither was reviewed.
+
+## 2. Anthropic's public skills — already installed or covered
+
+[anthropics/skills](https://github.com/anthropics/skills) @ `c82f95b` (4 December 2026), 19 skills. The licence allows copying (Apache-2.0 in the skill folders); there is just little left to copy. Most are already on this account (`docx`, `pdf`, `pptx`, `xlsx`, `mcp-builder`, `skill-creator`, `frontend-design`, `canvas-design`, `theme-factory`, `web-artifacts-builder`, `doc-coauthoring`), and `slack-gif-creator` and `algorithmic-art` are in motion-tools-and-skills.
+
+| What | Upstream path | Why it is useful |
+|---|---|---|
+| `webapp-testing` | `skills/webapp-testing/` | Testing a local web app with Python Playwright scripts. [`tools/playwright-cli`](../tools/playwright-cli/NOTES.md) does the same job with less code. Its `with_server.py`, which starts one or more dev servers, waits for them, runs a test and stops them, is worth taking if a test script needs it |
+| `discernment-nudge` | `skills/discernment-nudge/` | Ends a substantial answer with two or three questions that help the reader check its facts and assumptions, at most once per conversation. A good model for an editorial-check skill in a newsroom |
