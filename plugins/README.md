@@ -12,6 +12,7 @@ A folder holds either the plugin as published (copied with its licence, or our o
 | [`impeccable/`](impeccable/NOTES.md) | UI design skill, 5 review subagents and **hooks on every edit** | `/plugin marketplace add pbakaus/impeccable` | pbakaus (Apache-2.0) |
 | [`text-to-cad/`](text-to-cad/NOTES.md) | 9 CAD skills: parametric parts, drawings, FEA, KiCad, slicing, Blender renders, robot descriptions | `/plugin marketplace add earthtojake/text-to-cad` | earthtojake (MIT) |
 | [`openseo/`](openseo/NOTES.md) | 12 SEO skills and the OpenSEO MCP (keywords, audits, local SEO, reports) | `/plugin marketplace add every-app/open-seo` | every-app (MIT) |
+| [`nanolize/`](nanolize/NOTES.md) | 4 skills and an MCP server that rewrite a repo into a smaller one with the same behaviour, checked against the original; a mode for repos that render a film. WSL2 on Windows; heavy on tokens | `claude plugin marketplace add https://github.com/NVlabs/nanolize.git` | NVlabs (Apache-2.0) |
 
 ## Installing a plugin
 

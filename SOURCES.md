@@ -125,3 +125,11 @@ From a 20-repo "3D motion studio" list. The other eighteen are motion, 3D or web
 |---|---|---|---|---|---|
 | 58 | [microsoft/playwright](https://github.com/microsoft/playwright) | Browser automation and testing; since 2026 also a command line and three skills for coding agents | Apache-2.0 (© Microsoft Corporation) | `3e38e4b`; npm `@playwright/cli` 0.1.27 | Notes only: [`tools/playwright-cli/`](tools/playwright-cli/NOTES.md) |
 | 59 | [anthropics/skills](https://github.com/anthropics/skills) | Anthropic's public skills: documents, design, `mcp-builder`, `skill-creator`, `webapp-testing` and others (19) | Apache-2.0 per skill folder; no licence file at the root | `c82f95b` (4 December 2026) | Reference only: [`docs/reference-only.md`](docs/reference-only.md#2-anthropics-public-skills--already-installed-or-covered) |
+
+### 23 December 2026: nanolize (60)
+
+From a list of eleven links shared with motion-tools-and-skills. The others are motion and video projects and are recorded in [motion-tools-and-skills](https://github.com/VisualxIntelligence/motion-tools-and-skills) (its rows 220–231).
+
+| # | Repository | What it is | Licence | Commit | In this repo |
+|---|---|---|---|---|---|
+| 60 | [NVlabs/nanolize](https://github.com/NVlabs/nanolize) | NVIDIA's tools for smaller agent-written code: a plugin and CLI that rewrite a repo and verify the result, and two standalone skills | Apache-2.0 (© 2026 NVIDIA CORPORATION & AFFILIATES) | `b184db3` (1.1) | [`skills/nano-coding/`](skills/nano-coding/NOTES.md) copied; notes for the plugin in [`plugins/nanolize/`](plugins/nanolize/NOTES.md). `nano-code2video` is in the motion repo |
