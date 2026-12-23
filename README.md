@@ -52,6 +52,7 @@ When a skill lands, add a row here under its job with a link to its `NOTES.md`:
 | [`security-audit`](skills/security-audit/NOTES.md) | **Code.** Cloudflare's defensive security reviewer: diff reviews in a session or CI, multi-agent full audits, threat models |
 | [`rattle-skills`](skills/rattle-skills/NOTES.md) | **Code.** Two skills from Anthropic's Rattle (research preview): write and prove Rattle programs, whose contracts are proved down to the x86 executable, and AnTT proofs |
 | [`crabbox-skills`](skills/crabbox-skills/NOTES.md) | **Code.** Run tests and builds on a separate box (local container, VM or cloud) with Crabbox; free local quickstart first |
+| [`nano-coding`](skills/nano-coding/NOTES.md) | **Code.** Rules that keep an agent's code small from the first pass: only what was asked, reuse first, flat files, one check, stop |
 | [`docling`](skills/docling/NOTES.md) | **Documents.** Convert PDFs (scanned too), Office files, HTML and audio to Markdown or JSON, for reading, extraction and RAG |
 | [`browser-use-skills`](skills/browser-use-skills/NOTES.md) | **Automation.** Five browser-use skills: drive a real browser, library and cloud references, isolated remote browsers, QA scoring |
 | [`openclaw-skills`](skills/openclaw-skills/NOTES.md) | **Automation.** 20 skills from OpenClaw, one per CLI: mcporter, tmux, summarize, oracle, spike, diagrams, Python and Node debuggers, PDFs, Whisper, ElevenLabs, Gemini, Google Workspace, mail, Notion, Obsidian, Trello, X, feeds |
@@ -94,6 +95,7 @@ Most install from their own marketplaces, so this repo keeps notes; DeepTutor's 
 - [`impeccable/`](plugins/impeccable/NOTES.md): UI design review with subagents and hooks that run on every edit.
 - [`text-to-cad/`](plugins/text-to-cad/NOTES.md): physical parts, drawings, KiCad and print preparation.
 - [`openseo/`](plugins/openseo/NOTES.md): SEO research and audits through OpenSEO's MCP.
+- [`nanolize/`](plugins/nanolize/NOTES.md): rewrite a repo into a smaller one that behaves the same, with the evidence; needs WSL2 on Windows and spends a lot of tokens.
 
 ## [`starters/`](starters/README.md) — templates to build on
 
@@ -140,6 +142,7 @@ Each survey is listed in full, with commits and licences, in [`SOURCES.md`](SOUR
 | # | Date (2026) | Added |
 |---|---|---|
 | 0 | 13 Dec | Repo set up: folder layout, method, templates and the repo check |
+| 9 | 23 Dec | From a list shared with motion-tools-and-skills: NVIDIA's nano-coding skill copied, and its nanolize repo-shrinking plugin as notes. The film version (nano-code2video), OpenTV, Google's GNM and the rest went to the motion repo |
 | 8 | 22 Dec | Playwright CLI (Microsoft) as notes, and Anthropic's public skills repo reviewed, from a 20-repo "3D motion studio" list; the rest went to motion-tools-and-skills |
 | 7 | 20 Dec | Rattle (anthropics/rattle), Anthropic's verified Rust-like language: its two skills (`rattle`, `antt`) copied as a pack |
 | 6 | 20 Dec | Freefall (voice and screen agent with an MCP server) as notes; the same list's Bob (headless 3D modeller) went to motion-tools-and-skills |

@@ -35,6 +35,7 @@ Code review, debugging, testing, refactoring, architecture, deployment.
 | [`security-audit`](security-audit/NOTES.md) | Defensive security review of code: guidance, diff review in a session or CI, multi-agent full audits with a report, threat-model drafts | A harness with subagents; Node 18+, git | cloudflare/security-audit-skill (MIT) |
 | [`rattle-skills`](rattle-skills/NOTES.md) | Pack of 2 from Anthropic's Rattle research preview: write, prove and speed up Rattle programs (Rust-like code with contracts proved down to the x86 executable), and write and fix AnTT proofs. Not maintained upstream; not for production | A clone of anthropics/rattle; x86-64 Linux with AVX2 (WSL2 on Windows), Bazelisk, 16–32 GiB memory | anthropics/rattle (Apache-2.0) |
 | [`crabbox-skills`](crabbox-skills/NOTES.md) | Pack of 2: run a repo's tests and builds on a separate box (local container, VM or cloud, any OS) with Crabbox, starting with a free local quickstart | `crabbox` CLI, Docker or Podman | openclaw/crabbox (MIT) |
+| [`nano-coding`](nano-coding/NOTES.md) | One page of rules for writing less code the first time: build only what was asked, reuse before writing, flat files, one check, stop. Best for small tools; install per project | Nothing | NVlabs/nanolize (Apache-2.0) |
 
 ## Data, documents and files
 
