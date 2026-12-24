@@ -116,6 +116,7 @@ Nothing added yet.
 **Guides**
 
 - [`guides/open-source-apps-for-agents/`](docs/guides/open-source-apps-for-agents/NOTES.md): 43 open-source apps from the "GitHub Repo Offer Vault": what each is, whether its licence lets you run it for clients, and how an agent connects (MCP, skill, plugin, API).
+- [`guides/claude-opus-5-6/`](docs/guides/claude-opus-5-6/NOTES.md): working with Claude Opus 5.6: which effort level, Opus or Sonnet, what breaks when an API app moves from 5.5, refusals and fallback, and prompt fixes with their side effects.
 - [`guides/openclaw-ecosystem/`](docs/guides/openclaw-ecosystem/NOTES.md): the OpenClaw ecosystem and MCP: a verdict per link, what was copied, what "$0" means, and a checklist before installing ClawHub skills.
 - [`guides/treg-gateway/`](docs/guides/treg-gateway/NOTES.md): treg's call-chaining recipes, how it packages one skill for eight agent platforms, its design notes for a credential-injecting tool proxy, and its rules for listing an API.
 
@@ -142,6 +143,7 @@ Each survey is listed in full, with commits and licences, in [`SOURCES.md`](SOUR
 | # | Date (2026) | Added |
 |---|---|---|
 | 0 | 13 Dec | Repo set up: folder layout, method, templates and the repo check |
+| 10 | 25 Dec | A guide to working with Claude Opus 5.6 (effort, cost, migration, refusals, prompt fixes), from an X article checked against Anthropic's documentation; its motion section went to motion-tools-and-skills |
 | 9 | 23 Dec | From a list shared with motion-tools-and-skills: NVIDIA's nano-coding skill copied, and its nanolize repo-shrinking plugin as notes. The film version (nano-code2video), OpenTV, Google's GNM and the rest went to the motion repo |
 | 8 | 22 Dec | Playwright CLI (Microsoft) as notes, and Anthropic's public skills repo reviewed, from a 20-repo "3D motion studio" list; the rest went to motion-tools-and-skills |
 | 7 | 20 Dec | Rattle (anthropics/rattle), Anthropic's verified Rust-like language: its two skills (`rattle`, `antt`) copied as a pack |
