@@ -133,3 +133,11 @@ From a list of eleven links shared with motion-tools-and-skills. The others are 
 | # | Repository | What it is | Licence | Commit | In this repo |
 |---|---|---|---|---|---|
 | 60 | [NVlabs/nanolize](https://github.com/NVlabs/nanolize) | NVIDIA's tools for smaller agent-written code: a plugin and CLI that rewrite a repo and verify the result, and two standalone skills | Apache-2.0 (© 2026 NVIDIA CORPORATION & AFFILIATES) | `b184db3` (1.1) | [`skills/nano-coding/`](skills/nano-coding/NOTES.md) copied; notes for the plugin in [`plugins/nanolize/`](plugins/nanolize/NOTES.md). `nano-code2video` is in the motion repo |
+
+### 25 December 2026: an article on Opus 5.6 (61)
+
+One X article, shared for both repos. It links to no repository. Its motion section is recorded in [motion-tools-and-skills](https://github.com/VisualxIntelligence/motion-tools-and-skills) (its row 232).
+
+| # | Repository | What it is | Licence | Commit | In this repo |
+|---|---|---|---|---|---|
+| 61 | [seeco (@seeconvm) on X](https://x.com/seeconvm/status/2135124526451294633) | "Claude Opus 5.6: The Full Breakdown", 22 December 2026: an article, not a repository | No licence stated | — | Nothing copied. Our own guide, checked against Anthropic's documentation: [`docs/guides/claude-opus-5-6/`](docs/guides/claude-opus-5-6/NOTES.md) |

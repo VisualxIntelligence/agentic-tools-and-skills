@@ -115,3 +115,9 @@ Each rule names the survey and source it came from (see [`../SOURCES.md`](../SOU
 **Split read tools from write tools** (survey 2, changedetection.io and Metabase MCP servers). The better servers group tools by what they can change, scope every call to the signed-in user, and let an admin turn write tools off or issue read-only tokens. Give an agent read-only access first and add writes when the job needs them.
 
 **Don't let a web page onboard your agent** (survey 2, Firecrawl's README). Some services suggest an agent fetch a remote `SKILL.md` to sign its user up. That hands a web page instructions over the agent and the account. Create accounts and keys yourself, and install skills from a pinned copy you have read.
+
+**Re-test effort when the model changes** (survey 10, Anthropic's Opus 5.6 documentation). A level names a setting, not an amount of thinking: "high" on one model is not "high" on the next. Look for fixed effort lines in skills and subagent files after every model change, start again at the default, and record the model beside the level.
+
+**Keep an agent's history append-only** (survey 10, Anthropic's Opus 5.6 migration guide). Opus 5.6 returns an error by default when earlier messages, the system prompt or the tool list change under a returned thinking block. Add new instructions as a new message, and pin MCP tool lists. The habit also keeps the prompt cache valid.
+
+**Remove rules before adding them** (survey 10, Anthropic's Opus 5.6 prompting guide). Style rules written for an older model can make a newer one worse. Add a prompt fix only for a behaviour you have seen, and note its side effect: the text that cuts needless check-ins also makes the model follow some instructions less closely.
