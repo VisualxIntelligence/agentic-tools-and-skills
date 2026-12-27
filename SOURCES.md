@@ -141,3 +141,12 @@ One X article, shared for both repos. It links to no repository. Its motion sect
 | # | Repository | What it is | Licence | Commit | In this repo |
 |---|---|---|---|---|---|
 | 61 | [seeco (@seeconvm) on X](https://x.com/seeconvm/status/2135124526451294633) | "Claude Opus 5.6: The Full Breakdown", 22 December 2026: an article, not a repository | No licence stated | — | Nothing copied. Our own guide, checked against Anthropic's documentation: [`docs/guides/claude-opus-5-6/`](docs/guides/claude-opus-5-6/NOTES.md) |
+
+### 27 December 2026: a film-crew list (62–63)
+
+From a list of twelve repositories shared with motion-tools-and-skills. All twelve are film and 3D projects and are recorded in [motion-tools-and-skills](https://github.com/VisualxIntelligence/motion-tools-and-skills) (its rows 233–244). Two of them gave a rule each for this repo.
+
+| # | Repository | What it is | Licence | Commit | In this repo |
+|---|---|---|---|---|---|
+| 62 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | HTML-to-video renderer with a local preview server and agent skills | Apache-2.0 (© 2026 HeyGen, Inc.) | `d37b3e2` (0.10.77) | Not copied. The local-server rule in [`docs/techniques.md`](docs/techniques.md#11-rules-learnt-from-surveys) comes from its commit `39d059e7` |
+| 63 | [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | MCP server that drives an open Blender | GPL-3.0-or-later | `ed60f22` (2.7.0) | Not copied. The safe-mode rule in [`docs/techniques.md`](docs/techniques.md#11-rules-learnt-from-surveys), in our own words |
