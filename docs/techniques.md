@@ -121,3 +121,14 @@ Each rule names the survey and source it came from (see [`../SOURCES.md`](../SOU
 **Keep an agent's history append-only** (survey 10, Anthropic's Opus 5.6 migration guide). Opus 5.6 returns an error by default when earlier messages, the system prompt or the tool list change under a returned thinking block. Add new instructions as a new message, and pin MCP tool lists. The habit also keeps the prompt cache valid.
 
 **Remove rules before adding them** (survey 10, Anthropic's Opus 5.6 prompting guide). Style rules written for an older model can make a newer one worse. Add a prompt fix only for a behaviour you have seen, and note its side effect: the text that cuts needless check-ins also makes the model follow some instructions less closely.
+
+**Make a local server prove it is yours before you send it a key** (survey 11, HyperFrames' `seam-gate.mjs`, commit `39d059e7`). Any program can listen on `localhost`, so an address is not proof of who answers. A script that sends its token to "the preview on port 5380" hands the token to whatever holds that port.
+- Send a random number first, with no token. The real server answers with a signature over that number, the address and its settings, made with a secret file only your user account can read. Check the signature, then send the key.
+- Try `127.0.0.1` and `[::1]` by name and keep using the one that answered correctly: "localhost" can reach a different program on the next call. Don't follow redirects.
+- When the check fails, stop and say so. Don't fall back to sending the key.
+- Tested on 27 December 2026 with a stand-in server and a made-up key: the version before the fix sent the key, the fixed one refused.
+
+**Give an app that runs code a safe mode, and leave it on** (survey 11, MCP for Blender's `BLENDER_MCP_SAFE_MODE`). One tool that runs any Python inside Blender, Unreal or a spreadsheet can do whatever the user can, and the text that steers the agent may come from a downloaded file. Checking each script before it runs is cheap: block reading and writing files outside the app's own save and export, starting programs, network access, and code that stays behind after the script ends. Ordinary work still passes.
+- A filter like this catches accidents and simple attacks. It is not a sandbox: for files you don't trust, run the app in a container or a separate account.
+- In Blender MCP it is off by default, so set it in the config rather than trusting the agent to ask. Any server of ours that runs code should have it on by default.
+- Save the open file before the agent starts, and let only one agent drive an app at a time.

@@ -143,6 +143,7 @@ Each survey is listed in full, with commits and licences, in [`SOURCES.md`](SOUR
 | # | Date (2026) | Added |
 |---|---|---|
 | 0 | 13 Dec | Repo set up: folder layout, method, templates and the repo check |
+| 11 | 27 Dec | Two rules in `techniques.md`, from a film-crew list shared with motion-tools-and-skills: make a local server prove it is yours before sending it a key, and give any app that runs code a safe mode. The tools themselves went to the motion repo |
 | 10 | 25 Dec | A guide to working with Claude Opus 5.6 (effort, cost, migration, refusals, prompt fixes), from an X article checked against Anthropic's documentation; its motion section went to motion-tools-and-skills |
 | 9 | 23 Dec | From a list shared with motion-tools-and-skills: NVIDIA's nano-coding skill copied, and its nanolize repo-shrinking plugin as notes. The film version (nano-code2video), OpenTV, Google's GNM and the rest went to the motion repo |
 | 8 | 22 Dec | Playwright CLI (Microsoft) as notes, and Anthropic's public skills repo reviewed, from a 20-repo "3D motion studio" list; the rest went to motion-tools-and-skills |
